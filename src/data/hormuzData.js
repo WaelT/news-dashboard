@@ -67,7 +67,7 @@ export const hormuzData = {
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
     tankerRates: 'LATEST (28 Nov, Day 274): US CENTCOM disabled M/V Pacific Archer (Palau-flagged bulk carrier) in Gulf of Oman — 6th comm …',
     trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '28 Nov (Day 274): IRGC Navy claims 2 tankers struck naval mines at Khasab port area and near Strait of Hormuz — 1 UKMTO-confirmed as outbound tanker struck ~18 NM east of Khasab; total vessels attacked now 109 (aninews.in; IRGC Navy; UKMTO; Nov 28 2026)',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
