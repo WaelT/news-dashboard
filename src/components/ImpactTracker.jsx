@@ -31,7 +31,7 @@ const DEFAULT_CASUALTIES = {
   israel: { killed: 74, wounded: 9441 },
   usa: { killed: 26, wounded: 865 },
   lebanon: { killed: 4386, wounded: 12407 },
-  yemen: { killed: 2361, wounded: 5890 },
+  yemen: { killed: 2361, wounded: 10519 },
   iraq: { killed: 180, wounded: 757 },
   uae: { killed: 16, wounded: 246 },
   kuwait: { killed: 15, wounded: 315 },

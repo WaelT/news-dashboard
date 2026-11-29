@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:57:30.630Z",
+  "updatedAt": "2026-11-29T23:39:08.341Z",
   "source": "Wikipedia, Al Jazeera, HRANA, Reuters",
   "casualties": {
     "iran": {
@@ -12,14 +12,14 @@
     },
     "yemen": {
       "killed": 2361,
-      "wounded": 5890
+      "wounded": 10519
     },
     "iraq": {
       "killed": 146,
       "wounded": 525
     },
     "israel": {
-      "killed": 74,
+      "killed": 73,
       "wounded": 7841
     },
     "saudi": {
