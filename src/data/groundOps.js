@@ -4127,6 +4127,13 @@ const groundOps = {
       event: "Day 274 — US CENTCOM disabled M/V Pacific Archer (Palau-flagged bulk carrier) in Gulf of Oman — 6th ship disabled since blockade resumed; Kuwait summoned Iran's ambassador (formal protest); Italy filed UN complaint over 2 Italian technicians killed Nov 27; Iran vows to break US blockade; 158 ships redirected (CENTCOM/Al Jazeera); IRGC/CENTCOM pause Day 118 — 84th consecutive day; Houthi Bab al-Mandab blockade Day 132; Lebanon ceasefire Day 162 holds (4,386/12,407); Brent ~$94–96/bbl; OPEC+ meeting Nov 29 (Al Jazeera; CBS News; Iran International; CENTCOM; Nov 28 2026)",
       type: 'ceasefire',
     },
+    {
+      date: '2026-11-29',
+      lat: 48.21,
+      lng: 16.37,
+      event: "Day 275 — OPEC+ Nov 29 ministerial meeting (Vienna) confirms December output targets held steady — Iran war uncertainty + dual Hormuz/Bab al-Mandab disruptions cited; Iran SNSC adviser Mokhber: Iran will not reopen Hormuz under US blockade; IMO: ~300 ships stranded; CENTCOM denies IRGC carrier/toll/seizure claims; Brent ~$97–99/bbl (+3% weekly); IRGC/CENTCOM diplomatic pause Day 119 — 85th consecutive day; Houthi Bab al-Mandab blockade Day 133; Lebanon ceasefire Day 163 holds (4,386/12,407); no new US KIA (26 total; 865 wounded) (Reuters; OPEC; CENTCOM; Gulf News; IMO; Al Jazeera; Nov 29 2026)",
+      type: 'ceasefire',
+    },
   ],
 };
 

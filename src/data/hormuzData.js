@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-11-28',
+  updated: '2026-11-29',
 
   current: {
     transitsPerDay: 4,
@@ -73,7 +73,7 @@ export const hormuzData = {
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Nov 28 (Day 274, Bab al-Mandab blockade Day 132): Saudi crude via Red Sea halted 125th consecutive day since July 26; Kuwait summoned Iran\'s ambassador over drone attack on vital site …',
+      detail: 'Nov 29 (Day 275, Bab al-Mandab blockade Day 133): Saudi crude via Red Sea halted 126th consecutive day since July 26; OPEC+ confirmed December output targets steady — Saudi Arabia backed hold; Brent ~$97–99/bbl …',
     },
     {
       country: 'Iraq',
@@ -89,7 +89,7 @@ export const hormuzData = {
     },
     {
       country: 'Asia',
-      detail: 'Nov 28 (Day 274): Brent ~$94–96/bbl ahead of OPEC+ Nov 29 meeting; OPEC+ expected to hold output targets steady amid Iran war uncertainty; Japan and South Korea continue Cape of Good Hope rerouting; ANZ: Hormuz traffic at 49% of normal; 158 ships redirected per CENTCOM …',
+      detail: 'Nov 29 (Day 275): OPEC+ ministerial meeting confirmed December output targets held steady — Iran war uncertainty + dual chokepoint disruptions cited; Brent ~$97–99/bbl (+3% weekly gain); Japan and South Korea continue Cape of Good Hope rerouting; IMO: ~300 ships stranded in/near Hormuz, strait "remains dangerous"; CENTCOM: 158 ships redirected, 6 disabled; ANZ: Hormuz traffic at 49% of normal …',
     },
   ],
 };
