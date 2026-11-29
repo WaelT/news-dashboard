@@ -89,7 +89,7 @@ export const hormuzData = {
     },
     {
       country: 'Asia',
-      detail: 'Nov 29 (Day 275): OPEC+ ministerial meeting confirmed December output targets held steady — Iran war uncertainty + dual chokepoint disruptions cited; Brent ~$97–99/bbl (+3% weekly gain); Japan and South Korea continue Cape of Good Hope rerouting; IMO: ~300 ships stranded in/near Hormuz, strait "remains dangerous"; CENTCOM: 158 ships redirected, 6 disabled; ANZ: Hormuz traffic at 49% of normal …',
+      detail: 'Nov 29 (Day 275): OPEC+ ministerial meeting confirmed December output targets held steady — Iran war uncertainty + dual chokepoint disruptions cited; Brent ~$97–99/bbl (+3% weekly gain); Japan and South Korea continue Cape of Good Hope rerouting …',
     },
   ],
 };
