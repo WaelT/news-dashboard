@@ -2700,6 +2700,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 274', 'pacific archer disabled', 'gulf of oman', 'blockade enforcement', 'kuwait summons ambassador', 'italy un complaint', '158 ships redirected', 'diplomatic pause day 118', 'brent 94-96', 'houthi blockade day 132', 'lebanon ceasefire day 162', 'opec november 29'],
   },
+  {
+    id: 310,
+    name: 'Day 275 — OPEC+ Holds Output Steady; CENTCOM Denies IRGC Claims; Iran Refuses to Reopen Hormuz',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'ceasefire',
+    icon: 'ceasefire',
+    description: 'Day 275 (Nov 29): OPEC+ ministers convened and confirmed December 2026 oil output targets held steady — all 21 members agreed to hold amid Iran war uncertainty and dual Hormuz/Bab al-Mandab chokepoint disruptions; 2027 quota hike decision deferred. Brent rose ~3% on the week to ~$97–99/bbl. CENTCOM denied Iranian claims about striking USS Abraham Lincoln, charging $2.5M per transit, and seizing Iranian tankers — calling them "fabricated." Iran\'s SNSC adviser Mokhber stated Iran will not reopen the Strait of Hormuz while the US naval blockade is in place. IMO Secretary-General: ~300 ships remain stranded in or near the strait. CENTCOM: 158 merchant ships redirected and 6 disabled since blockade resumed. IRGC/CENTCOM diplomatic pause Day 119 — 85th consecutive day without confirmed land-based kinetic exchanges. Houthi Bab al-Mandab blockade Day 133 — Saudi crude via Red Sea halted 126th consecutive day. Lebanon ceasefire Day 163 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). (Reuters; OPEC secretariat; CENTCOM; Gulf News; IMO; Al Jazeera; Nov 29 2026)',
+    status: 'active',
+    keywords: ['day 275', 'opec output steady december', 'centcom denies irgc claims', 'abraham lincoln denial', 'hormuz tolls denied', 'iran refuses reopen hormuz', 'mokhber blockade', 'imo 300 ships stranded', '158 ships redirected', 'diplomatic pause day 119', '85th consecutive day', 'brent 97-99', 'houthi blockade day 133', 'lebanon ceasefire day 163'],
+  },
 ];
 
 export default conflictZones;
