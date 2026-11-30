@@ -410,6 +410,8 @@ const casualtyTimeline = [
   { date: '2026-11-28', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
   // Day 275: OPEC+ Nov 29 ministerial meeting confirmed December output targets held steady — Iran war uncertainty and dual Hormuz/Bab al-Mandab disruptions cited; CENTCOM/IRGC diplomatic pause Day 119 — 85th consecutive day without confirmed land-based kinetic exchanges; Brent ~$97–99/bbl (+3% weekly gain); CENTCOM denies IRGC claims about carrier strikes, shipping charges, tanker seizures; Iran SNSC adviser Mokhber: Iran will not reopen Hormuz under US blockade; IMO: ~300 ships stranded; CENTCOM: 158 ships redirected, 6 disabled; Houthi Bab al-Mandab blockade Day 133 — Saudi crude via Red Sea halted 126th consecutive day since July 26; Lebanon ceasefire Day 163 holds (4,386/12,407); no new battle deaths confirmed; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (Reuters; OPEC secretariat; Gulf News; CENTCOM; Investing.com; IMO; Al Jazeera; DoD; Nov 29 2026)
   { date: '2026-11-29', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
+  // Day 276: IRGC/CENTCOM diplomatic pause Day 120 — 86th consecutive day without confirmed land-based exchanges; no new confirmed casualties from official sources; Lebanon ceasefire Day 164 holds (4,386/12,407); Houthi Bab al-Mandab blockade Day 134 — Saudi crude halted 127th consecutive day; Brent ~$91–95/bbl; all figures trajectory-based; Wikipedia scrape failed (network) (Al Jazeera; CENTCOM; DoD; Nov 30 2026)
+  { date: '2026-11-30', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
 ];
 
 export default casualtyTimeline;
