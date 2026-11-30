@@ -63,17 +63,17 @@ export const hormuzData = {
     seafarersKilled: 25,    // +1 confirmed by UN Nov 14 (Al Jazeera Nov 14: "UN says 25 seafarers killed in, around Hormuz since US-Israel war on Iran"); prior 24: No new confirmed deaths Oct 13–14 (crew safe in Oct 14 UKMTO incidents); prior 24: +1 Aug 18 Minoan Dignity (chief engineer; CNBC/NBC News); +1 Jul 31 Hormuz (AOL); 17 prior confirmed including Jun 10 MT Settebello, Jul 12 GFS Galaxy (Indian), Jul 14 M/V Mombasa (Indian)
     minesDetected: 12,
     minesFound: 12,
-    minelayersDestroyed: 18,
+    minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (29–30 Nov, Day 275-276): UKMTO Warning 221-26 (Nov 29): tanker struck by unidentified projectile in Strait of Ho …',
-    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    tankerRates: 'LATEST (29–30 Nov, Day 275-276): IRGC claimed 3 tanker mine strikes Nov 29; CNBC: "Third tanker hits naval mine in Strait of Hormuz" Nov 30; Brent snapped 3-week losing streak on tanker attacks + Saudi energy infrastructure fears; 25+ Hormuz attacks in November — record monthly count since war began; Saudi-led coalition struck Houthi targets Nov 29; Houthis vowed to target all Saudi Red Sea ports (CNBC Nov 29 2026)',
+    trumpUltimatum: 'LATEST (29 Nov): CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Hormuz before it could deploy; IRGC claimed 3 tanker mine strikes Nov 29; Houthis vowed to target all Saudi Red Sea ports on Red Sea coast after Saudi-led strikes on Houthi targets (CNBC; ABC News; Middle East Monitor; Nov 29 2026)',
+    iranThreat: '29 Nov: IRGC Navy claimed 3 oil tankers hit naval mines in Strait of Hormuz — CNBC confirmed 3rd mine hit Nov 30; CENTCOM destroyed Iranian minelaying vessel same day; IRGC active mine campaign continues; prior 14 Nov: Iran Navy reported tanker struck mine in eastern Strait of Hormuz',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Nov 30 (Day 276, Bab al-Mandab blockade Day 134): Saudi crude via Red Sea halted 127th consecutive day since July 26; Nov 29: IRGC claimed 2 tankers hit Hormuz mines (CENTCOM disputed); UKMTO Warning 221-26 confirmed 1 tanker struck Nov 29 …',
+      detail: 'Nov 30 (Day 276, Bab al-Mandab blockade Day 134): Saudi crude via Red Sea halted 127th consecutive day since July 26; Nov 29: IRGC claimed 2 tankers hit Hormuz mines (CENTCOM disputed); UKMTO Warning 221-26 confirmed 1 tanker struck Nov 29; Saudi-led coalition struck Houthi targets Nov 29 — Houthis vowed to target all Saudi Red Sea ports in retaliation (CNBC Nov 29 2026) …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Nov 30 (Day 276): UKMTO total vessels attacked 110 (22+ attacks in November — highest monthly total since war began per CNN); UKMTO Warning 221-26 (Nov 29): tanker struck by unidentified projectile in Strait; IRGC claimed 2 tanker mine strikes north of Khasab Nov 29 (CENTCOM disputed) …',
+      detail: 'Nov 29–30 (Day 275–276): UKMTO total vessels attacked 110 — 3 more tankers claimed hit by mines Nov 29 (IRGC; CNBC confirmed 3rd mine hit Nov 30); CENTCOM destroyed Iranian minelaying vessel Nov 29; 25+ Hormuz attacks in November — record monthly count since war began; prior: 107 attacks as of Nov 23 (22 attacks in November per CNN); IRGC claimed 6 total incidents Nov 19–22 …',
     },
     {
       country: 'Asia',
-      detail: 'Nov 30 (Day 276): Brent ~$91–95/bbl; OPEC+ Dec output targets held steady (Nov 29 meeting — Iran war + dual chokepoint disruptions cited); diplomatic stalemate Day 120; Japan and South Korea continue Cape of Good Hope rerouting; UKMTO total 110 vessels attacked …',
+      detail: 'Nov 29–30 (Day 275–276): Brent ~$91–95/bbl (snapped 3-week losing streak on tanker attacks + Saudi energy infrastructure fears); OPEC+ Dec output targets held steady (Nov 29 meeting — Iran war + dual chokepoint disruptions cited); diplomatic stalemate Day 120; Japan and South Korea continue Cape of Good Hope rerouting; IRGC mine campaign ongoing — 25+ November attacks (record monthly); UKMTO total 110 vessels attacked …',
     },
   ],
 };
