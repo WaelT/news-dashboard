@@ -4134,6 +4134,13 @@ const groundOps = {
       event: "Day 275 — OPEC+ Nov 29 ministerial meeting (Vienna) confirms December output targets held steady — Iran war uncertainty + dual Hormuz/Bab al-Mandab disruptions cited; Iran SNSC adviser Mokhber: Iran will not reopen Hormuz under US blockade; IMO: ~300 ships stranded; CENTCOM denies IRGC carrier/toll/seizure claims; Brent ~$97–99/bbl (+3% weekly); IRGC/CENTCOM diplomatic pause Day 119 — 85th consecutive day; Houthi Bab al-Mandab blockade Day 133; Lebanon ceasefire Day 163 holds (4,386/12,407); no new US KIA (26 total; 865 wounded) (Reuters; OPEC; CENTCOM; Gulf News; IMO; Al Jazeera; Nov 29 2026)",
       type: 'ceasefire',
     },
+    {
+      date: '2026-12-01',
+      lat: 25.2,
+      lng: 55.3,
+      event: "Day 277 — Iran IRGC/SNSC head Mohsen Rezaei threatened to strike US-owned AI data centres in UAE and Saudi Arabia if the US restarts the war, describing it as a 'new front' in Iran's deterrence posture; Iran FM spokesman stated Iran's military had used SpaceX Starlink as 'lawful spoils of war'; Houthis submitted comprehensive ceasefire proposal via Oman to Saudi-led coalition (land/sea/air halts, airport/seaport reopening, oil exports resumption, prisoner exchange) — Saudi coalition not responding positively; IRGC/CENTCOM diplomatic pause Day 121 — 87th consecutive day without confirmed land-based exchanges; UKMTO total vessels attacked 110; Houthi Bab al-Mandab blockade Day 135 — Saudi crude halted 128th consecutive day; Lebanon ceasefire Day 165 holds (4,386/12,407); Brent ~$91–96/bbl; no new US KIA (26 total; 865 wounded) (Gulf News; Newsweek; Middle East Monitor; Briev; CBS News; Al Jazeera; Dec 1 2026)",
+      type: 'escalation',
+    },
   ],
 };
 

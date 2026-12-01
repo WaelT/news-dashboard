@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-11-30',
+  updated: '2026-12-01',
 
   current: {
     transitsPerDay: 4,
@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (29–30 Nov, Day 275-276): IRGC claimed 3 tanker mine strikes Nov 29; CNBC: "Third tanker hits naval mine in Strait of Hormuz" Nov 30; Brent snapped 3-week losing streak on tanker attacks + Saudi energy infrastructure fears; 25+ Hormuz attacks in November — record monthly count since war began; Saudi-led coalition struck Houthi targets Nov 29; Houthis vowed to target all Saudi Red Sea ports (CNBC Nov 29 2026)',
-    trumpUltimatum: 'LATEST (29 Nov): CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Hormuz before it could deploy; IRGC claimed 3 tanker mine strikes Nov 29; Houthis vowed to target all Saudi Red Sea ports on Red Sea coast after Saudi-led strikes on Houthi targets (CNBC; ABC News; Middle East Monitor; Nov 29 2026)',
-    iranThreat: '29 Nov: IRGC Navy claimed 3 oil tankers hit naval mines in Strait of Hormuz — CNBC confirmed 3rd mine hit Nov 30; CENTCOM destroyed Iranian minelaying vessel same day; IRGC active mine campaign continues; prior 14 Nov: Iran Navy reported tanker struck mine in eastern Strait of Hormuz',
+    tankerRates: 'LATEST (1 Dec, Day 277): Iran (IRGC/SNSC head Rezaei) threatened US-owned AI data centres in UAE/Saudi Arabia as "new front" if war resumes (Newsweek; Middle East Monitor; Dec 1); Houthis submitted comprehensive ceasefire proposal to Saudi coalition via Oman — Saudi-not responding positively; Iran FM spokesman: Starlink used as "lawful spoils of war"; UKMTO total 110 vessels attacked; CENTCOM: Hormuz transit routes clear; Brent ~$91–96/bbl; prior (29–30 Nov): IRGC claimed 3 tanker mine strikes Nov 29; CNBC: "Third tanker hits naval mine" Nov 30; 25+ Hormuz attacks in November — record monthly count since war began (CNBC; Gulf News; Nov 29 2026)',
+    trumpUltimatum: 'LATEST (1 Dec): Iran\'s IRGC/SNSC head Mohsen Rezaei warned that US-owned AI data centres in UAE and Saudi Arabia will be targeted if the US restarts the war; Iran FM claimed Starlink used as "lawful spoils of war"; prior (29 Nov): CENTCOM struck and destroyed Iranian minelaying vessel in Hormuz before it could deploy mines; IRGC claimed 3 tanker mine strikes Nov 29 (CNBC; ABC News; Gulf News; Middle East Monitor; Dec 1 2026)',
+    iranThreat: '1 Dec: IRGC/SNSC head Rezaei threatened to strike US AI data centres in UAE/Saudi Arabia if US resumes war — characterised as new deterrence front (Newsweek; Middle East Monitor; Dec 1 2026); IRGC active mine campaign ongoing — 110 vessels attacked total (UKMTO); prior 29 Nov: IRGC claimed 3 tanker mine strikes — CENTCOM destroyed Iranian minelaying vessel same day',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Nov 30 (Day 276, Bab al-Mandab blockade Day 134): Saudi crude via Red Sea halted 127th consecutive day since July 26; Nov 29: IRGC claimed 2 tankers hit Hormuz mines (CENTCOM disputed); UKMTO Warning 221-26 confirmed 1 tanker struck Nov 29; Saudi-led coalition struck Houthi targets Nov 29 — Houthis vowed to target all Saudi Red Sea ports in retaliation (CNBC Nov 29 2026) …',
+      detail: 'Dec 1 (Day 277, Bab al-Mandab blockade Day 135): Saudi crude via Red Sea halted 128th consecutive day since July 26; Houthis submitted comprehensive ceasefire proposal via Oman to Saudi-led coalition covering all fronts, airports/seaports, oil exports, prisoner exchange — Saudi coalition not responding positively; prior Nov 29: Saudi-led coalition struck Houthi targets — Houthis vowed to target all Saudi Red Sea ports; CENTCOM: Hormuz routes clear; Brent ~$91–96/bbl (Gulf News; Briev; CBS News; CNBC; Dec 1 2026) …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Nov 29–30 (Day 275–276): UKMTO total vessels attacked 110 — 3 more tankers claimed hit by mines Nov 29 (IRGC; CNBC confirmed 3rd mine hit Nov 30); CENTCOM destroyed Iranian minelaying vessel Nov 29; 25+ Hormuz attacks in November — record monthly count since war began; prior: 107 attacks as of Nov 23 (22 attacks in November per CNN); IRGC claimed 6 total incidents Nov 19–22 …',
+      detail: 'Dec 1 (Day 277): UKMTO total vessels attacked 110 — CENTCOM confirms Hormuz transit routes remain clear of sea mines following Nov 29 minelayer destruction; Iran (Rezaei) threatened US data centres in region as new deterrence front; Houthi ceasefire proposal via Oman to Saudi coalition — no Saudi response; Brent ~$91–96/bbl; prior Nov 29–30: 3 more tankers claimed hit by mines Nov 29; CENTCOM destroyed Iranian minelaying vessel Nov 29; 25+ Hormuz attacks in November — record monthly count since war began (CENTCOM; Gulf News; Newsweek; Dec 1 2026) …',
     },
     {
       country: 'Asia',
-      detail: 'Nov 29–30 (Day 275–276): Brent ~$91–95/bbl (snapped 3-week losing streak on tanker attacks + Saudi energy infrastructure fears); OPEC+ Dec output targets held steady (Nov 29 meeting — Iran war + dual chokepoint disruptions cited); diplomatic stalemate Day 120; Japan and South Korea continue Cape of Good Hope rerouting; IRGC mine campaign ongoing — 25+ November attacks (record monthly); UKMTO total 110 vessels attacked …',
+      detail: 'Dec 1 (Day 277): Brent ~$91–96/bbl; diplomatic stalemate Day 121; Iran threatens US AI data centres in UAE/Saudi Arabia — technology sector concerns rising among Gulf-based US firms; Japan and South Korea continue Cape of Good Hope rerouting; Houthi comprehensive ceasefire offer to Saudi coalition (via Oman) — if accepted, Bab al-Mandab reopening possible; IRGC mine campaign ongoing — 110 vessels attacked total; OPEC+ Dec output targets held steady (Nov 29) amid dual chokepoint disruptions (Gulf News; Newsweek; Briev; OPEC; Dec 1 2026) …',
     },
   ],
 };

@@ -2711,6 +2711,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 275', 'opec output steady december', 'centcom denies irgc claims', 'abraham lincoln denial', 'hormuz tolls denied', 'iran refuses reopen hormuz', 'mokhber blockade', 'imo 300 ships stranded', '158 ships redirected', 'diplomatic pause day 119', '85th consecutive day', 'brent 97-99', 'houthi blockade day 133', 'lebanon ceasefire day 163'],
   },
+  {
+    id: 311,
+    name: 'Day 277 — Iran Threatens US Data Centres; Houthis Offer Saudi Ceasefire; Starlink "Spoils of War"',
+    lat: 25.2,
+    lng: 55.3,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 277 (Dec 1): Iran\'s IRGC/SNSC head Mohsen Rezaei threatened to strike US-owned AI data centres in the UAE and Saudi Arabia if Washington resumes the war — characterised as a "new front" in Iran\'s deterrence posture (Newsweek; Middle East Monitor; Dec 1 2026). Iran FM spokesman stated that Iran\'s military used SpaceX\'s Starlink satellite network as "lawful spoils of war." Houthis submitted a comprehensive ceasefire proposal via Oman to the Saudi-led coalition covering all land, sea, and air fronts, the reopening of airports and seaports, resumption of oil exports for public salaries, and release of all prisoners; Saudi coalition has not responded positively (Briev; CBS News; Dec 1 2026). IRGC/CENTCOM diplomatic pause Day 121 — 87th consecutive day without confirmed land-based kinetic exchanges. UKMTO: 110 vessels attacked total. Houthi Bab al-Mandab blockade Day 135 — Saudi crude via Red Sea halted 128th consecutive day. Lebanon ceasefire Day 165 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$91–96/bbl. (Gulf News; Newsweek; Middle East Monitor; Briev; CBS News; Al Jazeera; Dec 1 2026)',
+    status: 'active',
+    keywords: ['day 277', 'iran data centres threat', 'rezaei data centers', 'us ai data centres uae', 'houthi ceasefire proposal', 'saudi coalition ceasefire', 'starlink spoils of war', 'diplomatic pause day 121', '87th consecutive day', 'ukmto 110 vessels', 'houthi blockade day 135', 'lebanon ceasefire day 165', 'brent 91-96'],
+  },
 ];
 
 export default conflictZones;
