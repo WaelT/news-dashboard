@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (2 Dec, Day 278): IRGC claimed 3 oil tankers hit naval mines in Hormuz Dec 1–2 — UKMTO did NOT issue alerts for Dec 1 incidents (ABC News); Brent surged ~5% to $94.79/bbl on Dec 1 (at $94.47 Dec 2 23:37 UTC); IMF PortWatch recorded 3 commercial transits Nov 29 vs pre-crisis baseline of 85/day; Iran FM Rezaei: "greatest economic crisis of the century" if US resumes war; Iran offering Hormuz reopening within 2 days if conditions met — no US acceptance; IRGC/CENTCOM diplomatic pause Day 122 — 88th consecutive day without confirmed land-based exchanges …',
-    trumpUltimatum: 'LATEST (2 Dec): Iran offering to reopen Hormuz within 2 days if the United States meets its conditions — no agreement reached; Iran raising temperature in Hormuz, testing Trump\'s strategic patience (The Hill Dec 2 2026)',
-    iranThreat: '2 Dec: Iran\'s IRGC claimed 3 oil tankers hit naval mines while transiting "unauthorised routes" in Strait of Hormuz Dec 1–2 — UKMTO did not confirm; IRGC warns vessels that American protection "will not help them pass safely"',
+    tankerRates: 'LATEST (2 Dec, Day 278): IRGC claimed 3 oil tankers hit naval mines in Hormuz Dec 1–2 — UKMTO did NOT issue alerts for D …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
