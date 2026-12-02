@@ -40,10 +40,10 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-01',
+  updated: '2026-12-02',
 
   current: {
-    transitsPerDay: 4,
+    transitsPerDay: 3,
     oilFlowMbd: 9.2,
     disruptionPct: 50,
   },
@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (1 Dec, Day 277): Iran (IRGC/SNSC head Rezaei) threatened US-owned AI data centres in UAE/Saudi Arabia as "new fr …',
-    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    tankerRates: 'LATEST (2 Dec, Day 278): IRGC claimed 3 oil tankers hit naval mines in Hormuz Dec 1–2 — UKMTO did NOT issue alerts for Dec 1 incidents (ABC News); Brent surged ~5% to $94.79/bbl on Dec 1 (at $94.47 Dec 2 23:37 UTC); IMF PortWatch recorded 3 commercial transits Nov 29 vs pre-crisis baseline of 85/day; Iran FM Rezaei: "greatest economic crisis of the century" if US resumes war; Iran offering Hormuz reopening within 2 days if conditions met — no US acceptance; IRGC/CENTCOM diplomatic pause Day 122 — 88th consecutive day without confirmed land-based exchanges …',
+    trumpUltimatum: 'LATEST (2 Dec): Iran offering to reopen Hormuz within 2 days if the United States meets its conditions — no agreement reached; Iran raising temperature in Hormuz, testing Trump\'s strategic patience (The Hill Dec 2 2026)',
+    iranThreat: '2 Dec: Iran\'s IRGC claimed 3 oil tankers hit naval mines while transiting "unauthorised routes" in Strait of Hormuz Dec 1–2 — UKMTO did not confirm; IRGC warns vessels that American protection "will not help them pass safely"',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 1 (Day 277, Bab al-Mandab blockade Day 135): Saudi crude via Red Sea halted 128th consecutive day since July 26; Houthis submitted comprehensive ceasefire proposal via Oman to Saudi-led coalition covering all fronts, airports/seaports, oil exports, prisoner exchange — Saudi coalition not respond …',
+      detail: 'Dec 2 (Day 278, Bab al-Mandab blockade Day 136): Saudi crude via Red Sea halted 129th consecutive day since July 26; Houthis submitted comprehensive ceasefire proposal via Oman to Saudi-led coalition covering all fronts, airports/seaports, oil exports, prisoner exchange — Saudi coalition not respond …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 1 (Day 277): UKMTO total vessels attacked 110 — CENTCOM confirms Hormuz transit routes remain clear of sea mines following Nov 29 minelayer destruction; Iran (Rezaei) threatened US data centres in region as new deterrence front …',
+      detail: 'Dec 2 (Day 278): UKMTO total vessels attacked 110 (CENTCOM-confirmed); IRGC claimed 3 more tankers hit mines Dec 1–2 — UKMTO not confirmed; IMF PortWatch 3 transits Nov 29 vs 85 pre-crisis baseline; Iran offering Hormuz reopening within 2 days if US meets conditions (no agreement) …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 1 (Day 277): Brent ~$91–96/bbl; diplomatic stalemate Day 121; Iran threatens US AI data centres in UAE/Saudi Arabia — technology sector concerns rising among Gulf-based US firms; Japan and South Korea continue Cape of Good Hope rerouting …',
+      detail: 'Dec 2 (Day 278): Brent surged ~5% to $94.79/bbl on Dec 1 (at $94.47 Dec 2) on Hormuz mine fears; diplomatic stalemate Day 122; Japan and South Korea continue Cape of Good Hope rerouting; Iran FM Rezaei warns of "greatest economic crisis of the century" if US resumes war …',
     },
   ],
 };
