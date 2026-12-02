@@ -4141,6 +4141,13 @@ const groundOps = {
       event: "Day 277 — Iran IRGC/SNSC head Mohsen Rezaei threatened to strike US-owned AI data centres in UAE and Saudi Arabia if the US restarts the war, describing it as a 'new front' in Iran's deterrence posture; Iran FM spokesman stated Iran's military had used SpaceX Starlink as 'lawful spoils of war'; Houthis submitted comprehensive ceasefire proposal via Oman to Saudi-led coalition (land/sea/air halts, airport/seaport reopening, oil exports resumption, prisoner exchange) — Saudi coalition not responding positively; IRGC/CENTCOM diplomatic pause Day 121 — 87th consecutive day without confirmed land-based exchanges; UKMTO total vessels attacked 110; Houthi Bab al-Mandab blockade Day 135 — Saudi crude halted 128th consecutive day; Lebanon ceasefire Day 165 holds (4,386/12,407); Brent ~$91–96/bbl; no new US KIA (26 total; 865 wounded) (Gulf News; Newsweek; Middle East Monitor; Briev; CBS News; Al Jazeera; Dec 1 2026)",
       type: 'escalation',
     },
+    {
+      date: '2026-12-02',
+      lat: 26.5,
+      lng: 56.3,
+      event: "Day 278 — IRGC claimed 3 oil tankers hit naval mines in Strait of Hormuz Dec 1–2 (UKMTO did NOT confirm — ABC News); Brent surged ~5% to $94.79/bbl Dec 1, at $94.47 Dec 2; IMF PortWatch recorded 3 transits Nov 29 vs pre-crisis baseline 85/day; Iran offered to reopen Hormuz within 2 days if US meets conditions — no agreement reached; Iran FM Rezaei: 'greatest economic crisis of the century' if war resumes; IRGC/CENTCOM diplomatic pause Day 122 — 88th consecutive day without confirmed land-based exchanges; Houthi Bab al-Mandab blockade Day 136 — Saudi crude halted 129th consecutive day; Lebanon ceasefire Day 166 holds (4,386/12,407); no new US KIA (26 total; 865 wounded) (Nation Thailand; ABC News; CBS News; houseofsaud.com; Strait of Hormuz Daily Brief; The Hill; Al Jazeera; Dec 2 2026)",
+      type: 'escalation',
+    },
   ],
 };
 
