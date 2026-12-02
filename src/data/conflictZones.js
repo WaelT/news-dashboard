@@ -2722,6 +2722,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 277', 'iran data centres threat', 'rezaei data centers', 'us ai data centres uae', 'houthi ceasefire proposal', 'saudi coalition ceasefire', 'starlink spoils of war', 'diplomatic pause day 121', '87th consecutive day', 'ukmto 110 vessels', 'houthi blockade day 135', 'lebanon ceasefire day 165', 'brent 91-96'],
   },
+  {
+    id: 312,
+    name: 'Day 278 — IRGC Claims 3 Tankers Hit Mines; Brent Surges ~5%; Iran Offers 2-Day Hormuz Deal',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 278 (Dec 2): Iran\'s IRGC claimed three oil tankers struck naval mines in the Strait of Hormuz on Dec 1–2, warning ships that US military protection "will not help them pass safely" and that tankers are using "unauthorised routes" (houseofsaud.com; Strait of Hormuz Daily Brief; Dec 1–2 2026). UKMTO did NOT issue alerts for the December 1 incidents (ABC News). Oil prices surged ~5% on December 1 — Brent settled at $94.79/bbl and was at $94.47 on Dec 2 (+4.35% over 24 hours). IMF PortWatch recorded only 3 commercial transits on November 29, compared with a pre-crisis baseline of 85 per day. Iran offered to reopen the Strait of Hormuz within two days if the United States meets its conditions — no agreement was reached (Seoul Economic Daily; CBS News). Iran FM Mohsen Rezaei warned of the "greatest economic crisis of the century" if the US resumed the conflict (The Hill). CENTCOM struck and destroyed an Iranian minelaying vessel (drone/boat) in the Strait of Hormuz on Nov 29 before it could deploy mines. IRGC/CENTCOM diplomatic pause Day 122 — 88th consecutive day without confirmed IRGC land-based ballistic missile or drone exchanges per CENTCOM. Houthi Bab al-Mandab blockade Day 136 — Saudi crude via Red Sea halted 129th consecutive day since July 26. Lebanon ceasefire Day 166 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). (Nation Thailand; ABC News; CBS News; houseofsaud.com; Strait of Hormuz Daily Brief; The Hill; CENTCOM; Al Jazeera; Dec 2 2026)',
+    status: 'active',
+    keywords: ['day 278', 'irgc mine claims december', '3 tankers mines hormuz', 'brent surge 5 percent', 'brent 94.79', 'iran 2 day hormuz offer', 'imf portwatch 3 transits', 'rezaei economic crisis', 'diplomatic pause day 122', '88th consecutive day', 'ukmto 110 vessels', 'houthi blockade day 136', 'lebanon ceasefire day 166'],
+  },
 ];
 
 export default conflictZones;
