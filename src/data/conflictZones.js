@@ -2744,6 +2744,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 279', 'trump rules out deal', 'trump no iran deal', 'iran gulf oil exports threat', 'araghchi gulf oil block', 'qatar mediation continues', 'senate war powers rejected', 'ghalibaf dialogue', 'diplomatic pause day 123', '89th consecutive day', 'houthi blockade day 137', 'lebanon ceasefire day 167', 'brent 93-96'],
   },
+  {
+    id: 314,
+    name: 'Day 279 — UKMTO Confirms MT Glasgow LNG Tanker Hit Dec 2; IRGC Claims 4th Mine Strike Dec 3',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'naval',
+    icon: 'naval',
+    description: 'Day 279 (Dec 3): UKMTO confirmed that LNG tanker MT Glasgow (Liberia-flagged) was struck by an unknown projectile while exiting the Strait of Hormuz on December 2 — all crew safe including 2 Indian seafarers; India\'s shipping minister publicly identified the vessel as MT Glasgow; CENTCOM has not attributed the strike; total UKMTO vessels attacked now 111. Separately, IRGC Navy claimed on December 3 that another oil tanker caught fire after striking a mine on the unauthorized southern transit route while under US military aircraft protection — vessel unnamed; UKMTO issued no alert for this claim. The cumulative IRGC mine and projectile campaign has now seen the IRGC claim 17+ tanker strikes in December 1–3 alone (combined with Nov 29–Dec 2 claims); UKMTO and CENTCOM have confirmed a subset. IRGC/CENTCOM diplomatic pause Day 123 — 89th consecutive day without confirmed land-based exchanges. Houthi Bab al-Mandab blockade Day 137 — Saudi crude via Red Sea halted 130th consecutive day. Lebanon ceasefire Day 167 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. (UKMTO; India shipping ministry; Al Arabiya; Fars; gsmglobalnews.com; Kayhan Life; Montel News; SANA; Dec 2–3 2026)',
+    status: 'active',
+    keywords: ['day 279', 'mt glasgow lng tanker', 'ukmto 111 vessels', 'irgc mine dec 3', 'unauthorized southern route', 'liberia flagged tanker hormuz', 'india shipping minister glasgow', 'diplomatic pause day 123', 'houthi blockade day 137', 'lebanon ceasefire day 167'],
+  },
 ];
 
 export default conflictZones;
