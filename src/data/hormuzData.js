@@ -66,14 +66,14 @@ export const hormuzData = {
     minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
     tankerRates: 'LATEST (2 Dec, Day 278): IRGC claimed 3 oil tankers hit naval mines in Hormuz Dec 1–2 — UKMTO did NOT issue alerts for D …',
-    trumpUltimatum: 'LATEST (3 Dec, Day 279): Trump declared the US is "not looking for a deal with Iran in any way" — insisting on a permanent end to the war, not a negotiated agreement; Trump said not seeking regime change but would be "fine" if it happened; also said Israel should hold off on new strikes until new Israeli government formed (Business Standard; TheArabWeekly; CBS News; Dec 2–3 2026)',
-    iranThreat: 'LATEST (3 Dec, Day 279): Iran FM Araghchi warned Tehran would take "new measures" to block oil exports from other Gulf states if the US naval blockade continues; Iran parliament speaker Ghalibaf said Iran is ready for dialogue "the moment the US lifts the naval blockade" (Al Jazeera; CBS News; Dec 3 2026)',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 3 (Day 279, Bab al-Mandab blockade Day 137): Saudi crude via Red Sea halted 130th consecutive day since July 26; Trump declared US "not looking for a deal with Iran in any way" — Saudi and Gulf partners watching for implications to their security arrangements; Houthi ceasefire proposal via Oman (submitted Dec 1) still awaiting Saudi-led coalition formal response; Iran FM Araghchi threatened to block Gulf state oil exports if US blockade continues (Al Jazeera; CBS News; Dec 3 2026)',
+      detail: 'Dec 3 (Day 279, Bab al-Mandab blockade Day 137): Saudi crude via Red Sea halted 130th consecutive day since July 26; Trump declared US "not looking for a deal with Iran in any way" — Saudi and Gulf partners watching for implications to their security arrangements …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 3 (Day 279): UKMTO total vessels attacked 110 (CENTCOM-confirmed through Dec 2); IRGC 3-tanker mine claims Dec 1–2 still unconfirmed by UKMTO; IMF PortWatch 3 transits Nov 29 vs 85 pre-crisis baseline; Oman mediating ongoing Qatar-facilitated diplomatic process; Iran FM Araghchi warned of Gulf oil export block if US blockade persists (Al Jazeera; UKMTO; CBS News; Dec 3 2026)',
+      detail: 'Dec 3 (Day 279): UKMTO total vessels attacked 110 (CENTCOM-confirmed through Dec 2); IRGC 3-tanker mine claims Dec 1–2 still unconfirmed by UKMTO; IMF PortWatch 3 transits Nov 29 vs 85 pre-crisis baseline; Oman mediating ongoing Qatar-facilitated diplomatic process …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 3 (Day 279): Brent ~$93–96/bbl (slight consolidation from Dec 1 surge); Trump declared no deal sought — market uncertainty on diplomatic track; Japan and South Korea continue Cape of Good Hope rerouting; Qatar confirmed mediation ongoing; Iran FM Araghchi warns of Gulf oil export block; diplomatic stalemate Day 123 — 89th consecutive day without confirmed land-based kinetic exchanges (Business Standard; CBS News; Al Jazeera; Dec 3 2026)',
+      detail: 'Dec 3 (Day 279): Brent ~$93–96/bbl (slight consolidation from Dec 1 surge); Trump declared no deal sought — market uncertainty on diplomatic track; Japan and South Korea continue Cape of Good Hope rerouting; Qatar confirmed mediation ongoing; Iran FM Araghchi warns of Gulf oil export block …',
     },
   ],
 };
