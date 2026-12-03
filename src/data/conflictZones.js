@@ -2733,6 +2733,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 278', 'irgc mine claims december', '3 tankers mines hormuz', 'brent surge 5 percent', 'brent 94.79', 'iran 2 day hormuz offer', 'imf portwatch 3 transits', 'rezaei economic crisis', 'diplomatic pause day 122', '88th consecutive day', 'ukmto 110 vessels', 'houthi blockade day 136', 'lebanon ceasefire day 166'],
   },
+  {
+    id: 313,
+    name: 'Day 279 — Trump Rules Out Iran Deal; Iran Threatens Gulf Oil Exports; Qatar Mediation Continues',
+    lat: 29.7,
+    lng: 54.0,
+    type: 'ceasefire',
+    icon: 'ceasefire',
+    description: 'Day 279 (Dec 3): President Trump declared the United States is "not looking for a deal with Iran in any way," insisting on a permanent end to the war rather than a negotiated agreement — a significant diplomatic shift (Business Standard; TheArabWeekly; CBS News; Dec 2–3 2026). Iran FM Araghchi warned Tehran would take "new measures" to block oil exports from other Gulf states if the US naval blockade continued, framing it as a retaliatory escalation. Iran parliament speaker Ghalibaf stated Iran remains ready for dialogue "the moment the US lifts the naval blockade." Qatar confirmed mediation efforts are continuing despite Trump\'s statement, with Qatari officials stressing that a political resolution remains achievable. The US Senate voted to reject another war powers resolution that would have required Congressional approval for continued US military operations in the region. Trump separately said he was not seeking regime change in Iran but it would be "fine" if it happened; also that Israel should hold off on new strikes until a new Israeli government is formed. IRGC/CENTCOM diplomatic pause Day 123 — 89th consecutive day without confirmed land-based kinetic exchanges. Houthi Bab al-Mandab blockade Day 137 — Saudi crude via Red Sea halted 130th consecutive day. Lebanon ceasefire Day 167 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. (Business Standard; TheArabWeekly; houseofsaud.com; CBS News; Al Jazeera; Qatar News Agency; Dec 3 2026)',
+    status: 'active',
+    keywords: ['day 279', 'trump rules out deal', 'trump no iran deal', 'iran gulf oil exports threat', 'araghchi gulf oil block', 'qatar mediation continues', 'senate war powers rejected', 'ghalibaf dialogue', 'diplomatic pause day 123', '89th consecutive day', 'houthi blockade day 137', 'lebanon ceasefire day 167', 'brent 93-96'],
+  },
 ];
 
 export default conflictZones;

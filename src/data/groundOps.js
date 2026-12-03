@@ -4148,6 +4148,13 @@ const groundOps = {
       event: "Day 278 — IRGC claimed 3 oil tankers hit naval mines in Strait of Hormuz Dec 1–2 (UKMTO did NOT confirm — ABC News); Brent surged ~5% to $94.79/bbl Dec 1, at $94.47 Dec 2; IMF PortWatch recorded 3 transits Nov 29 vs pre-crisis baseline 85/day; Iran offered to reopen Hormuz within 2 days if US meets conditions — no agreement reached; Iran FM Rezaei: 'greatest economic crisis of the century' if war resumes; IRGC/CENTCOM diplomatic pause Day 122 — 88th consecutive day without confirmed land-based exchanges; Houthi Bab al-Mandab blockade Day 136 — Saudi crude halted 129th consecutive day; Lebanon ceasefire Day 166 holds (4,386/12,407); no new US KIA (26 total; 865 wounded) (Nation Thailand; ABC News; CBS News; houseofsaud.com; Strait of Hormuz Daily Brief; The Hill; Al Jazeera; Dec 2 2026)",
       type: 'escalation',
     },
+    {
+      date: '2026-12-03',
+      lat: 29.7,
+      lng: 54.0,
+      event: "Day 279 — Trump declared US 'not looking for a deal with Iran in any way,' insisting on permanent end to war not an agreement; Iran FM Araghchi warned of 'new measures' to block Gulf oil exports if US blockade continues; Iran speaker Ghalibaf: ready for dialogue if US lifts blockade; Qatar confirmed mediation ongoing despite Trump's statement; US Senate rejected another war powers resolution; IRGC/CENTCOM diplomatic pause Day 123 — 89th consecutive day without confirmed land-based exchanges; Houthi Bab al-Mandab blockade Day 137 — Saudi crude halted 130th consecutive day; Lebanon ceasefire Day 167 holds (4,386/12,407); no new US KIA (26 total; 865 wounded); Brent ~$93–96/bbl (Business Standard; TheArabWeekly; CBS News; Al Jazeera; Qatar News Agency; Dec 3 2026)",
+      type: 'ceasefire',
+    },
   ],
 };
 
