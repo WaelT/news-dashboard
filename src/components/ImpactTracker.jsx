@@ -24,12 +24,12 @@ function flagUrl(cc) {
 }
 
 // Stamped by scripts/update-casualties.mjs on each scrape
-const DATA_AS_OF = 'DECEMBER 2, 2026';
+const DATA_AS_OF = 'DECEMBER 3, 2026';
 
 const DEFAULT_CASUALTIES = {
   iran: { killed: 3831, wounded: 33806 },
   israel: { killed: 74, wounded: 9441 },
-  usa: { killed: 26, wounded: 865 },
+  usa: { killed: 26, wounded: 871 },
   lebanon: { killed: 4386, wounded: 12407 },
   yemen: { killed: 2361, wounded: 10519 },
   iraq: { killed: 180, wounded: 757 },
