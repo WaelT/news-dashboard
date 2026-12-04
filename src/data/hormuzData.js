@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-04T12:00Z',
+  updated: '2026-12-04',
 
   current: {
     transitsPerDay: 3,
@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormuz under US protection since mid-November — highest intensity since summer; US warplanes struck Iranian air defense + cruise missile sites near strait nearly every other day for 10 days (Pentagon disputed "most intense" framing); prior 3 Dec: IRGC claimed 1 more tanker hit mine on unauthorized southern route under US aircraft cover — UKMTO unconfirmed; 2 Dec: UKMTO confirmed LNG tanker MT Glasgow (Liberia-flagged) hit by unknown projectile exiting strait — all crew safe (Times of Israel; NYT; UKMTO; Dec 3–4 2026)',
-    trumpUltimatum: 'LATEST (4 Dec, Day 280): NYT/ToI (Dec 3): Hormuz fighting at highest intensity since summer — Pentagon disputes; oil edges lower but stays supported (~$93–97/bbl); prior 3 Dec: Trump declared US "not looking for a deal with Iran in any way" — permanent end vs negotiated agreement; Iran FM Araghchi warns of "new measures" to block Gulf oil exports; Qatar confirmed mediation ongoing; US Senate rejected another war powers resolution (Times of Israel; NYT; fxbrokertrust.com; CBS News; Dec 3–4 2026)',
-    iranThreat: 'LATEST (4 Dec, Day 280): NYT (Dec 3): Iran struck 15 merchant vessels under US protection since mid-November; 3 US drones downed in 72h, 8 in past month, 69 total since Feb; Iran Navy drones/missiles targeting vessels attempting southward Hormuz exit on "unauthorized routes"; prior 3 Dec: IRGC claimed 1 oil tanker hit mine using "unauthorized southern route" under US military cover (UKMTO unconfirmed); 2 Dec: UKMTO confirmed MT Glasgow LNG tanker hit exiting Hormuz — all crew safe (NYT; Times of Israel; UKMTO; Dec 3–4 2026)',
+    tankerRates: 'LATEST (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormu …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 4 (Day 280): UKMTO total vessels attacked 111 (unchanged); NYT: Iran struck 15 vessels under US protection since mid-November — highest intensity since summer; IMF PortWatch 3 transits Nov 29 vs 85 pre-crisis baseline; US warplanes hitting Iranian air defense sites near strait nearly every other day for 10 days; Oman mediating ongoing Qatar-facilitated diplomatic process …',
+      detail: 'Dec 4 (Day 280): UKMTO total vessels attacked 111 (unchanged); NYT: Iran struck 15 vessels under US protection since mid-November — highest intensity since summer; IMF PortWatch 3 transits Nov 29 vs 85 pre-crisis baseline …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 4 (Day 280): Brent ~$93–97/bbl — edges lower but stays supported on sustained Hormuz tension; NYT: Iran struck 15 vessels under US escort since mid-November — Hormuz at highest intensity since summer; Japan and South Korea continue Cape of Good Hope rerouting; Qatar confirmed mediation ongoing despite diplomatic stalemate …',
+      detail: 'Dec 4 (Day 280): Brent ~$93–97/bbl — edges lower but stays supported on sustained Hormuz tension; NYT: Iran struck 15 vessels under US escort since mid-November — Hormuz at highest intensity since summer; Japan and South Korea continue Cape of Good Hope rerouting …',
     },
   ],
 };
