@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-04T14:00Z',
+  updated: '2026-12-04',
 
   current: {
     transitsPerDay: 3,
@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormuz under US military protection since mid-November — highest intensity since summer; US lost 3 drones in 72 hours, 8 in past month, 69 total since Feb; Pentagon self-defense strikes on Iranian air defense + cruise missile sites near strait nearly every other day for 10 days (Pentagon disputed "most intense" framing); Brent ~$93–97/bbl (NYT; Times of Israel; fxbrokertrust.com; Dec 3–4 2026)',
-    trumpUltimatum: 'LATEST (3 Dec, Day 279): Trump declared US "not looking for a deal with Iran in any way" — permanent end to war, not a negotiated agreement; Trump said not seeking regime change but "fine" if it happened; Qatar confirmed mediation contacts continuing despite Trump\'s statement; US Senate rejected another war powers resolution; Iran speaker Ghalibaf: ready for dialogue if US lifts blockade (Business Standard; TheArabWeekly; CBS News; Dec 3 2026)',
-    iranThreat: 'LATEST (4 Dec): NYT: Iran struck 15 merchant vessels under US military protection since mid-November (highest intensity since summer); IRGC Dec 3 mine claim (1 tanker on unauthorized southern route under US aircraft cover) unconfirmed by UKMTO; Iran FM Araghchi standing threat to block Gulf oil exports if US blockade continues; last UKMTO-confirmed: Dec 2 MT Glasgow LNG tanker (Liberia-flagged) struck by unknown projectile exiting Hormuz — all crew safe (India shipping ministry; NYT; UKMTO; Dec 2–4 2026)',
+    tankerRates: 'LATEST (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormu …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
