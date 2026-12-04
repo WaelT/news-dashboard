@@ -2755,6 +2755,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 279', 'mt glasgow lng tanker', 'ukmto 111 vessels', 'irgc mine dec 3', 'unauthorized southern route', 'liberia flagged tanker hormuz', 'india shipping minister glasgow', 'diplomatic pause day 123', 'houthi blockade day 137', 'lebanon ceasefire day 167'],
   },
+  {
+    id: 315,
+    name: 'Day 280 — Hormuz Fighting at Highest Intensity Since Summer; US Loses 69 Drones Since Feb',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 280 (Dec 4): The New York Times, citing unnamed US officials, reported that fighting between US forces and Iran around the Strait of Hormuz has reached its highest intensity since the summer. Since mid-November, Iran has struck at least 15 merchant vessels attempting to leave the strait under US military protection. The US has lost three drones in a recent 72-hour period, eight in the past month, and 69 total since February. Over the past 10 days, US warplanes hit Iranian air defense installations and cruise missile sites near the strait nearly every other day — the Pentagon characterised these as self-defense strikes. The Pentagon disputed the "most intense" framing (Times of Israel; Matrix News; Dec 3 2026). Oil prices edged lower but remained supported — Brent ~$93–97/bbl — as markets priced in Hormuz tension without a full escalation (fxbrokertrust.com; Dec 4 2026). IRGC/CENTCOM diplomatic pause Day 124 — 90th consecutive day without confirmed land-based exchanges. Houthi Bab al-Mandab blockade Day 138 — Saudi crude via Red Sea halted 131st consecutive day. Lebanon ceasefire Day 168 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). UKMTO vessels attacked: 111 (unchanged). (NYT; Times of Israel; fxbrokertrust.com; GV Wire; Matrix News; Dec 3–4 2026)',
+    status: 'active',
+    keywords: ['day 280', 'hormuz highest intensity summer', 'us drones lost 69', 'iran 15 merchant vessels', 'us warplanes air defense strikes', 'diplomatic pause day 124', '90th consecutive day', 'houthi blockade day 138', 'lebanon ceasefire day 168', 'brent 93-97'],
+  },
 ];
 
 export default conflictZones;

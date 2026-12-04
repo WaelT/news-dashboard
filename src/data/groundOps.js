@@ -4155,6 +4155,13 @@ const groundOps = {
       event: "Day 279 — Trump declared US 'not looking for a deal with Iran in any way,' insisting on permanent end to war not an agreement; Iran FM Araghchi warned of 'new measures' to block Gulf oil exports if US blockade continues; Iran speaker Ghalibaf: ready for dialogue if US lifts blockade; Qatar confirmed mediation ongoing despite Trump's statement; US Senate rejected another war powers resolution; IRGC/CENTCOM diplomatic pause Day 123 — 89th consecutive day without confirmed land-based exchanges; Houthi Bab al-Mandab blockade Day 137 — Saudi crude halted 130th consecutive day; Lebanon ceasefire Day 167 holds (4,386/12,407); no new US KIA (26 total; 865 wounded); Brent ~$93–96/bbl (Business Standard; TheArabWeekly; CBS News; Al Jazeera; Qatar News Agency; Dec 3 2026)",
       type: 'ceasefire',
     },
+    {
+      date: '2026-12-04',
+      lat: 26.5,
+      lng: 56.3,
+      event: "Day 280 — NYT/Times of Israel (Dec 3): fighting around Hormuz at highest intensity since summer — Iran struck 15 merchant vessels under US protection since mid-November; US drones: 3 downed in 72h, 8 in past month, 69 total since February; US warplanes hit Iranian air defense + cruise missile sites near Hormuz nearly every other day for 10 days (Pentagon disputed 'most intense' framing); IRGC/CENTCOM diplomatic pause Day 124 — 90th consecutive day without confirmed land-based exchanges; oil edges lower but supported — Brent ~$93–97/bbl; Houthi Bab al-Mandab blockade Day 138 — Saudi crude halted 131st consecutive day; Lebanon ceasefire Day 168 holds (4,386/12,407); no new US KIA (26 total; 865 wounded) (Times of Israel; NYT; fxbrokertrust.com; GV Wire; Matrix News; Dec 4 2026)",
+      type: 'escalation',
+    },
   ],
 };
 
