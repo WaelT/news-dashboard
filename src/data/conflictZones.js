@@ -2766,6 +2766,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 280', 'hormuz highest intensity summer', 'us drones lost 69', 'iran 15 merchant vessels', 'us warplanes air defense strikes', 'diplomatic pause day 124', '90th consecutive day', 'houthi blockade day 138', 'lebanon ceasefire day 168', 'brent 93-97'],
   },
+  {
+    id: 316,
+    name: 'Day 281 — US F-16 Downed Near Hormuz, Pilot Rescued; IRGC Claims 3 More Tanker Strikes; CENTCOM Destroys 2nd Mine-Laying Drone',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 281 (Dec 5): A US Air Force F-16 went down near the Strait of Hormuz on December 4-5; the pilot was rescued from the water by a Saronic Corsair unmanned surface vessel (drone boat) and subsequently airlifted to safety. Trump confirmed the pilot is in great shape. The cause remained unconfirmed: one US official told CBS News the jet was believed to have been shot down by a surface-to-air missile; other officials were more cautious; Trump said he was unsure whether it was mechanical or hostile fire. CENTCOM separately confirmed it destroyed a 2nd IRGC mine-laying sea drone this week (Dec 3 strike, announced Dec 4) before it could deploy mines in the strait; it was the 20th Iranian minelaying vessel destroyed since the campaign began. The IRGC claimed 3 more tankers struck naval mines overnight Dec 4-5 -- a US official told ABC News the claims were false; vessels unnamed and UKMTO issued no alert. UKMTO total vessels attacked remains 111 (UKMTO-confirmed). Iran\'s Supreme National Security Council secretary reiterated its 7 conditions for reopening Hormuz are non-negotiable. IRGC/CENTCOM diplomatic pause Day 125 -- 91st consecutive day without confirmed land-based exchanges. Houthi Bab al-Mandab blockade Day 139 -- Saudi crude via Red Sea halted 132nd consecutive day. Lebanon ceasefire Day 169 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93-97/bbl. (Iran International; ABC News; CBS News; The Hill; Air & Space Forces; The Aviationist; Xinhua; CENTCOM; Maritime Executive; Shafaq; Dec 4-5 2026)',
+    status: 'active',
+    keywords: ['day 281', 'f-16 downed hormuz', 'pilot rescued drone boat', 'saronic corsair', 'irgc tanker mines dec 5', 'centcom mine-laying drone destroyed 20', 'diplomatic pause day 125', '91st consecutive day', 'houthi blockade day 139', 'lebanon ceasefire day 169'],
+  },
 ];
 
 export default conflictZones;
