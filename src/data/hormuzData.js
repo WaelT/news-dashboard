@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (5 Dec, Day 281): US F-16 downed near Strait of Hormuz Dec 4–5 — pilot rescued by Saronic Corsair drone boat + airlifted; Trump: pilot "in great shape"; cause unconfirmed (possible SAM per one US official; CBS News; Iran International; Air & Space Forces); CENTCOM destroyed 2nd IRGC mine-laying sea drone this week (Dec 3 strike, confirmed Dec 4; Maritime Executive; Xinhua); IRGC claimed 3 more tankers hit mines overnight Dec 4–5 — US official denied (ABC News); prior (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormuz under US protection since mid-November; US lost 69 drones since Feb …',
-    trumpUltimatum: 'LATEST (5 Dec): Iran\'s Supreme National Security Council secretary stated Tehran\'s 7 conditions for reopening the Strait of Hormuz are non-negotiable; prior (4 Dec): Trump vowed to strike Iran again unless a lasting agreement is reached; US "not looking for a deal with Iran in any way" (CBS News liveblog; Iran International; Dec 4–5 2026)',
-    iranThreat: 'LATEST (5 Dec): IRGC claimed 3 oil tankers caught fire after striking naval mines in Strait of Hormuz overnight Dec 4–5 — US official told ABC News the claims were false; UKMTO issued no alert for these incidents; IRGC reiterated Hormuz remains under IRGC operational control and noncompliance endangers vessels (IRGC Navy; ABC News; Dec 5 2026)',
+    tankerRates: 'LATEST (5 Dec, Day 281): US F-16 downed near Strait of Hormuz Dec 4–5 — pilot rescued by Saronic Corsair drone boat + ai …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
@@ -89,7 +89,7 @@ export const hormuzData = {
     },
     {
       country: 'Asia',
-      detail: 'Dec 5 (Day 281): Brent ~$93–97/bbl — supported on sustained Hormuz tension; US F-16 downed near Hormuz Dec 4–5 — pilot rescued; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting; CENTCOM: 4,000+ vessels transited under US protection in recent months …',
+      detail: 'Dec 5 (Day 281): Brent ~$93–97/bbl — supported on sustained Hormuz tension; US F-16 downed near Hormuz Dec 4–5 — pilot rescued; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting …',
     },
   ],
 };
