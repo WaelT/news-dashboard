@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-04',
+  updated: '2026-12-05',
 
   current: {
     transitsPerDay: 3,
@@ -63,17 +63,17 @@ export const hormuzData = {
     seafarersKilled: 25,    // +1 confirmed by UN Nov 14 (Al Jazeera Nov 14: "UN says 25 seafarers killed in, around Hormuz since US-Israel war on Iran"); prior 24: No new confirmed deaths Oct 13–14 (crew safe in Oct 14 UKMTO incidents); prior 24: +1 Aug 18 Minoan Dignity (chief engineer; CNBC/NBC News); +1 Jul 31 Hormuz (AOL); 17 prior confirmed including Jun 10 MT Settebello, Jul 12 GFS Galaxy (Indian), Jul 14 M/V Mombasa (Indian)
     minesDetected: 12,
     minesFound: 12,
-    minelayersDestroyed: 19,    // +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
+    minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormu …',
-    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    tankerRates: 'LATEST (5 Dec, Day 281): US F-16 downed near Strait of Hormuz Dec 4–5 — pilot rescued by Saronic Corsair drone boat + airlifted; Trump: pilot "in great shape"; cause unconfirmed (possible SAM per one US official; CBS News; Iran International; Air & Space Forces); CENTCOM destroyed 2nd IRGC mine-laying sea drone this week (Dec 3 strike, confirmed Dec 4; Maritime Executive; Xinhua); IRGC claimed 3 more tankers hit mines overnight Dec 4–5 — US official denied (ABC News); prior (4 Dec, Day 280): NYT (Dec 3, citing US officials): Iran has struck 15 merchant vessels attempting to leave Hormuz under US protection since mid-November; US lost 69 drones since Feb …',
+    trumpUltimatum: 'LATEST (5 Dec): Iran\'s Supreme National Security Council secretary stated Tehran\'s 7 conditions for reopening the Strait of Hormuz are non-negotiable; prior (4 Dec): Trump vowed to strike Iran again unless a lasting agreement is reached; US "not looking for a deal with Iran in any way" (CBS News liveblog; Iran International; Dec 4–5 2026)',
+    iranThreat: 'LATEST (5 Dec): IRGC claimed 3 oil tankers caught fire after striking naval mines in Strait of Hormuz overnight Dec 4–5 — US official told ABC News the claims were false; UKMTO issued no alert for these incidents; IRGC reiterated Hormuz remains under IRGC operational control and noncompliance endangers vessels (IRGC Navy; ABC News; Dec 5 2026)',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 4 (Day 280, Bab al-Mandab blockade Day 138): Saudi crude via Red Sea halted 131st consecutive day since July 26; NYT reports Hormuz fighting at highest intensity since summer — Saudi crude continues Cape of Good Hope routing; oil edges lower but stays supported ~$93–97/bbl …',
+      detail: 'Dec 5 (Day 281, Bab al-Mandab blockade Day 139): Saudi crude via Red Sea halted 132nd consecutive day since July 26; US F-16 downed near Hormuz Dec 4–5 — pilot rescued; Saudi crude continues Cape of Good Hope routing; Brent ~$93–97/bbl …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 4 (Day 280): UKMTO total vessels attacked 111 (unchanged); NYT: Iran struck 15 vessels under US protection since mid-November — highest intensity since summer; IMF PortWatch 3 transits Nov 29 vs 85 pre-crisis baseline …',
+      detail: 'Dec 5 (Day 281): UKMTO total vessels attacked 111 (confirmed); CENTCOM destroyed 20th IRGC minelayer (Dec 3); US F-16 downed near Hormuz — pilot rescued; IRGC claimed 3 more tanker mine strikes overnight Dec 4–5 (US denied); IMF PortWatch ~3 transits/day vs 85 pre-crisis baseline …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 4 (Day 280): Brent ~$93–97/bbl — edges lower but stays supported on sustained Hormuz tension; NYT: Iran struck 15 vessels under US escort since mid-November — Hormuz at highest intensity since summer; Japan and South Korea continue Cape of Good Hope rerouting …',
+      detail: 'Dec 5 (Day 281): Brent ~$93–97/bbl — supported on sustained Hormuz tension; US F-16 downed near Hormuz Dec 4–5 — pilot rescued; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting; CENTCOM: 4,000+ vessels transited under US protection in recent months …',
     },
   ],
 };
