@@ -2777,6 +2777,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 281', 'f-16 downed hormuz', 'pilot rescued drone boat', 'saronic corsair', 'irgc tanker mines dec 5', 'centcom mine-laying drone destroyed 20', 'diplomatic pause day 125', '91st consecutive day', 'houthi blockade day 139', 'lebanon ceasefire day 169'],
   },
+  {
+    id: 317,
+    name: 'Day 282 — IRGC Claims 5 Tankers Aflame; UKMTO Confirms 3 Vessels Struck; IRGC Claims Saronic Corsair Seized',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'naval',
+    description: 'Day 282 (Dec 6): The IRGC Navy on Saturday Dec 5 claimed five tankers caught fire after striking naval mines or explosions in the eastern Strait of Hormuz while transiting the unauthorized southern route with AIS transponders disabled. UKMTO confirmed three vessels were struck in and around the strait on December 5 (gsmglobalnews citing UKMTO), bringing the cumulative UKMTO-confirmed vessel attack total to 114. UKMTO also reported a vessel struck by an unknown projectile 9 NM east of Fujairah on Friday Dec 5, injuring several crew members. The IRGC Navy separately claimed it had seized or trapped the Saronic Corsair unmanned surface vessel (the drone boat that rescued the downed F-16 pilot Dec 4–5) in the Strait of Hormuz — CENTCOM had not confirmed as of publication. Iran\'s Supreme National Security Council reiterated that its seven conditions for reopening Hormuz are non-negotiable. IRGC/CENTCOM diplomatic pause Day 126 — 92nd consecutive day without confirmed land-based exchanges. Houthi Bab al-Mandab blockade Day 140 — Saudi crude via Red Sea halted 133rd consecutive day since July 26. Lebanon ceasefire Day 170 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–97/bbl. (IRGC Navy; gsmglobalnews; UKMTO; houseofsaud.com; Middle East Eye; Yahoo News; Gulf News; CENTCOM; Dec 5–6 2026)',
+    status: 'active',
+    keywords: ['day 282', 'irgc five tankers dec 5', 'ukmto 114 vessels', 'ukmto 3 vessels dec 5', 'saronic corsair seized irgc', 'diplomatic pause day 126', '92nd consecutive day', 'houthi blockade day 140', 'lebanon ceasefire day 170', 'brent 93-97'],
+  },
 ];
 
 export default conflictZones;
