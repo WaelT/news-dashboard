@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-05',
+  updated: '2026-12-06',
 
   current: {
     transitsPerDay: 3,
@@ -73,7 +73,7 @@ export const hormuzData = {
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 5 (Day 281, Bab al-Mandab blockade Day 139): Saudi crude via Red Sea halted 132nd consecutive day since July 26; US F-16 downed near Hormuz Dec 4–5 — pilot rescued; Saudi crude continues Cape of Good Hope routing; Brent ~$93–97/bbl …',
+      detail: 'Dec 6 (Day 282, Bab al-Mandab blockade Day 140): Saudi crude via Red Sea halted 133rd consecutive day since July 26; Hormuz diplomatic pause Day 126 — 92nd consecutive day without land-based exchanges; Saudi crude continues Cape of Good Hope routing; Brent ~$93–97/bbl …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 5 (Day 281): UKMTO total vessels attacked 111 (confirmed); CENTCOM destroyed 20th IRGC minelayer (Dec 3); US F-16 downed near Hormuz — pilot rescued; IRGC claimed 3 more tanker mine strikes overnight Dec 4–5 (US denied); IMF PortWatch ~3 transits/day vs 85 pre-crisis baseline …',
+      detail: 'Dec 6 (Day 282): UKMTO total vessels attacked 111 (unchanged); CENTCOM confirmed 20th IRGC minelayer destroyed (Dec 3); diplomatic pause Day 126 — 92nd consecutive day without land-based exchanges; Iran 7 conditions non-negotiable; IMF PortWatch ~3 transits/day vs 85 pre-crisis baseline …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 5 (Day 281): Brent ~$93–97/bbl — supported on sustained Hormuz tension; US F-16 downed near Hormuz Dec 4–5 — pilot rescued; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting …',
+      detail: 'Dec 6 (Day 282): Brent ~$93–97/bbl — supported on sustained Hormuz tension; diplomatic pause Day 126; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting; Houthi blockade Day 140 …',
     },
   ],
 };
