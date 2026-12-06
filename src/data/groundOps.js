@@ -4169,6 +4169,13 @@ const groundOps = {
       event: "Day 281 — US F-16 downed near Strait of Hormuz; pilot rescued by Saronic Corsair drone boat then airlifted; Trump: pilot 'in great shape'; cause unclear (possible SAM hit per one US official); CENTCOM confirmed 2nd IRGC mine-laying sea drone destroyed this week (Dec 3); IRGC claimed 3 more tankers hit mines overnight Dec 4–5 — US official denied claims; Iran SNSC: 7 conditions for Hormuz reopening non-negotiable; IRGC/CENTCOM diplomatic pause Day 125 — 91st consecutive day without confirmed land-based exchanges; Houthi Bab al-Mandab blockade Day 139 — Saudi crude halted 132nd consecutive day; Lebanon ceasefire Day 169 holds (4,386/12,407); no new US KIA (26 total; 865 wounded); Brent ~$93–97/bbl (Iran International; ABC News; CBS News; The Hill; Air & Space Forces; Maritime Executive; CENTCOM; Dec 4–5 2026)",
       type: 'escalation',
     },
+    {
+      date: '2026-12-06',
+      lat: 26.5,
+      lng: 56.3,
+      event: "Day 282 — IRGC/CENTCOM diplomatic pause Day 126 — 92nd consecutive day without confirmed land-based exchanges; Hormuz stalemate continues with ~3 transits/day; Iran's 7 conditions for reopening remain non-negotiable; Houthi Bab al-Mandab blockade Day 140 — Saudi crude via Red Sea halted 133rd consecutive day; Lebanon ceasefire Day 170 holds (4,386/12,407); no new US KIA (26 total; 865 wounded); UKMTO vessels attacked: 111 (unchanged); Brent ~$93–97/bbl; all figures trajectory-based; Wikipedia scrape failed (network) (CENTCOM; Reuters; Al Jazeera; Dec 6 2026)",
+      type: 'ceasefire',
+    },
   ],
 };
 

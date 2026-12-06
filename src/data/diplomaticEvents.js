@@ -4230,6 +4230,13 @@ const diplomaticEvents = [
     status: 'escalation',
     detail: 'Day 281 (Dec 5) — A US Air Force F-16 went down near the Strait of Hormuz on December 4–5; the pilot was rescued from the water by a Saronic Corsair unmanned surface vessel and subsequently airlifted by helicopter. Trump confirmed the pilot is "in great shape." The cause of the crash remained unconfirmed: one US official told CBS News the jet was believed to have been shot down by an Iranian surface-to-air missile; other officials and Trump were more cautious about attribution. It was at least the second time a drone boat rescued service members whose aircraft crashed near the strait during the war. CENTCOM confirmed it destroyed a 2nd IRGC mine-laying sea drone this week (Dec 3), stating international transit lanes remained clear of mines. Iran\'s Supreme National Security Council secretary stated Tehran\'s seven conditions for reopening the Strait of Hormuz are non-negotiable. IRGC claimed 3 more tankers struck mines overnight Dec 4–5 — a US official denied the claims; UKMTO issued no alert for these incidents. IRGC/CENTCOM diplomatic pause Day 125 — 91st consecutive day without confirmed land-based kinetic exchanges. Houthi Bab al-Mandab blockade Day 139 — Saudi crude via Red Sea halted 132nd consecutive day. Lebanon ceasefire Day 169 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–97/bbl. (Iran International; ABC News; CBS News; The Hill; Air & Space Forces; The Aviationist; Maritime Executive; Xinhua; CENTCOM; Dec 4–5 2026)',
   },
+  {
+    date: '2026-12-06',
+    event: 'Day 282 — Hormuz Stalemate Continues; Diplomatic Pause Day 126; Houthi Blockade Day 140',
+    type: 'diplomacy',
+    status: 'stalled',
+    detail: 'Day 282 (Dec 6) — The Hormuz stalemate entered its 92nd consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. Iran\'s seven conditions for reopening the Strait of Hormuz remained non-negotiable per the SNSC, while Qatari and Omani mediation efforts continued. Strait transits remained severely constrained at ~3/day vs. pre-war baseline of 85-90/day. UKMTO vessels attacked total: 111 (unchanged). CENTCOM confirmed international transit lanes remained clear of sea mines following the destruction of the 20th IRGC mine-laying drone on Dec 3. Houthi Bab al-Mandab blockade Day 140 — Saudi crude via Red Sea halted 133rd consecutive day since July 26. Lebanon ceasefire Day 170 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–97/bbl. All figures trajectory-based; Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 6 2026)',
+  },
 ];
 
 export const STATUS_COLORS = {
