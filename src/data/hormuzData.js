@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (6 Dec, Day 282): IRGC claimed 5 tankers caught fire in eastern Hormuz on Dec 5 (Saturday) using unauthorized southern route with AIS disabled — UKMTO confirmed 3 vessels struck; IRGC Navy claimed to have seized/trapped Saronic Corsair US drone boat used to rescue downed F-16 pilot Dec 4–5 — CENTCOM has not confirmed; Hormuz stalemate diplomatic pause Day 126 — 92nd consecutive day without confirmed land-based exchanges; UKMTO total vessels attacked 114; CENTCOM confirmed 20 IRGC mine-layers destroyed; Brent ~$93–97/bbl (IRGC Navy; gsmglobalnews; CENTCOM; Yahoo News; Middle East Eye; houseofsaud.com; Dec 5–6 2026)',
+    tankerRates: 'LATEST (6 Dec, Day 282): IRGC claimed 5 tankers caught fire in eastern Hormuz on Dec 5 (Saturday) using unauthorized sou …',
     trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '5 Dec: IRGC Navy claimed 5 tankers caught fire in eastern Hormuz on unauthorized southern route; Iran SNSC reiterated its 7 conditions for reopening are non-negotiable; IRGC claimed to have seized Saronic Corsair US drone boat (CENTCOM unconfirmed); prior: 14 Nov: Iranian Navy reported tanker struck a naval mine in eastern Hormuz and caught fire',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
@@ -85,7 +85,7 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 6 (Day 282): UKMTO total vessels attacked 114 (+3 Dec 5 — UKMTO confirmed 3 vessels struck Saturday; IRGC claimed 5 tankers on unauthorized southern route); CENTCOM confirmed 20th IRGC minelayer destroyed (Dec 3); diplomatic pause Day 126 — 92nd consecutive day without land-based exchanges; Iran 7 conditions non-negotiable; IMF PortWatch ~3 transits/day vs 85 pre-crisis baseline …',
+      detail: 'Dec 6 (Day 282): UKMTO total vessels attacked 114 (+3 Dec 5 — UKMTO confirmed 3 vessels struck Saturday; IRGC claimed 5 tankers on unauthorized southern route); CENTCOM confirmed 20th IRGC minelayer destroyed (Dec 3); diplomatic pause Day 126 — 92nd consecutive day without land-based exchanges …',
     },
     {
       country: 'Asia',
