@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-06',
+  updated: '2026-12-07',
 
   current: {
     transitsPerDay: 3,
@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (6 Dec, Day 282): IRGC claimed 5 tankers caught fire in eastern Hormuz on Dec 5 (Saturday) using unauthorized sou …',
-    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    tankerRates: 'LATEST (7 Dec, Day 283): No new tanker attacks confirmed Dec 7; IRGC Dec 5 claim of 5 tanker fires (UKMTO confirmed 3) remains latest incident; Brent ~$93–95/bbl on sustained Hormuz tension; VLCC Hormuz rates remain elevated; Cape of Good Hope rerouting adds ~$1–2M/voyage for Asia-bound crude (CENTCOM; Reuters; UKMTO; Dec 7 2026)',
+    trumpUltimatum: 'LATEST (6 Dec): CENTCOM confirmed Dec 4 F-16 loss near Hormuz was caused by incorrect targeting from another US aircraft (friendly fire) — pilot ejected and was rescued by Saronic Corsair USV; CENTCOM also disabled M/T Fogas (Angola-flagged) Dec 6 for trying to violate Iran naval blockade (The Hill; CBS News; CENTCOM; Dec 6 2026)',
+    iranThreat: 'LATEST (5 Dec): IRGC claimed 5 tankers caught fire in eastern Hormuz on Dec 5 (Saturday) using unauthorized southern route with AIS disabled — UKMTO confirmed 3 of the 5 (UKMTO advisory; IRGC Navy statement; Dec 5 2026); prior (14 Nov): the Iranian Navy reported that an oil tanker struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 6 (Day 282, Bab al-Mandab blockade Day 140): Saudi crude via Red Sea halted 133rd consecutive day since July 26; Hormuz diplomatic pause Day 126 — 92nd consecutive day without land-based exchanges; Saudi crude continues Cape of Good Hope routing; Brent ~$93–97/bbl …',
+      detail: 'Dec 7 (Day 283, Bab al-Mandab blockade Day 141): Saudi crude via Red Sea halted 134th consecutive day since July 26; Hormuz diplomatic pause Day 127 — 93rd consecutive day without land-based exchanges; Saudi crude continues Cape of Good Hope routing; Brent ~$93–95/bbl …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 6 (Day 282): UKMTO total vessels attacked 114 (+3 Dec 5 — UKMTO confirmed 3 vessels struck Saturday; IRGC claimed 5 tankers on unauthorized southern route); CENTCOM confirmed 20th IRGC minelayer destroyed (Dec 3); diplomatic pause Day 126 — 92nd consecutive day without land-based exchanges …',
+      detail: 'Dec 7 (Day 283): UKMTO total vessels attacked 114 (unchanged from +3 Dec 5 — UKMTO confirmed 3 vessels struck Saturday; IRGC claimed 5 tankers on unauthorized southern route); CENTCOM confirmed F-16 friendly fire Dec 6 (incorrect targeting by another US aircraft on Dec 4); US disabled M/T Fogas Dec 6; diplomatic pause Day 127 — 93rd consecutive day without land-based exchanges …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 6 (Day 282): Brent ~$93–97/bbl — supported on sustained Hormuz tension; diplomatic pause Day 126; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting; Houthi blockade Day 140 …',
+      detail: 'Dec 7 (Day 283): Brent ~$93–95/bbl — supported on sustained Hormuz tension; diplomatic pause Day 127; IRGC 7 conditions for Hormuz reopening reiterated as non-negotiable; Japan and South Korea continue Cape of Good Hope rerouting; Houthi blockade Day 141 …',
     },
   ],
 };

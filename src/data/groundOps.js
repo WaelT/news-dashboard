@@ -4176,6 +4176,14 @@ const groundOps = {
       event: "Day 282 — IRGC/CENTCOM diplomatic pause Day 126 — 92nd consecutive day without confirmed land-based exchanges; Hormuz stalemate continues with ~3 transits/day; Iran's 7 conditions for reopening remain non-negotiable; Houthi Bab al-Mandab blockade Day 140 — Saudi crude via Red Sea halted 133rd consecutive day; Lebanon ceasefire Day 170 holds (4,386/12,407); no new US KIA (26 total; 865 wounded); UKMTO vessels attacked: 111 (unchanged); Brent ~$93–97/bbl; all figures trajectory-based; Wikipedia scrape failed (network) (CENTCOM; Reuters; Al Jazeera; Dec 6 2026)",
       type: 'ceasefire',
     },
+    {
+      date: '2026-12-07',
+      lat: 26.5,
+      lng: 56.3,
+      event: "Day 283 — CENTCOM Confirms F-16 Friendly Fire; US Disables Iranian-Blockade Violator; Diplomatic Pause Day 127",
+      type: 'escalation',
+      detail: "Day 283 (Dec 7) — CENTCOM's preliminary assessment confirmed the Dec 4 F-16 loss near Hormuz was caused by incorrect targeting by another US aircraft (friendly fire); pilot recovered in good condition after rescue by Saronic Corsair drone boat. CENTCOM separately confirmed it disabled M/T Fogas (Angola-flagged) in Gulf of Oman Dec 6 — vessel tried to violate Iran naval blockade and repeatedly refused orders. IRGC/CENTCOM diplomatic pause Day 127 — 93rd consecutive day without confirmed land-based kinetic exchanges; Iran's 7 conditions for Hormuz reopening remain non-negotiable; Qatari/Omani mediation continues. Houthi Bab al-Mandab blockade Day 141 — Saudi crude halted 134th consecutive day. Lebanon ceasefire Day 171 holds (4,386/12,407). UKMTO vessels attacked: 114 (unchanged). No new US KIA (26 total; 865 wounded). Brent ~$93–95/bbl. Wikipedia scrape failed (network). (CENTCOM; The Hill; CBS News; Al Jazeera; Iran International; Dec 7 2026)",
+    },
   ],
 };
 
