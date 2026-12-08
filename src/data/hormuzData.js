@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (8 Dec, Day 284): IRGC claimed additional tanker mine strikes near Hormuz Dec 7–8 — UKMTO not confirmed as of update; IRGC Navy stated two US MQ-class recon drones seized near Qeshm Island Dec 7 (Tehran Times — CENTCOM has not confirmed); US forces disabled M/T Fogas (Angola-flagged) in Gulf of Oman Dec 6 — 7th vessel disabled since blockade resumed; CENTCOM: 163+ commercial vessels redirected; Brent ~$91–93/bbl rose ~2% on Dec 7 on tanker fears then partially reversed; Democrats in Congress escalating push for legislative curb on Iran war (Stripes Dec 7)',
-    trumpUltimatum: 'LATEST (8 Dec): US Congressional Democrats filed legislation to cap Iran war spending and require new authorization; Trump\'s DoD continues "no deal necessary" posture — post-midterm stance unchanged; CENTCOM still operating under self-defense authorities near Strait; F-16 friendly fire (Dec 6 CENTCOM confirmation) added pressure on DoD messaging; Iran\'s 7-condition Hormuz reopening demand non-negotiable per SNSC; Qatari and Omani mediators still engaged per Qatar News Agency',
-    iranThreat: 'LATEST (8 Dec): IRGC Navy claimed to have seized 2 US reconnaissance drones near Qeshm Island Dec 7 (Tehran Times) — CENTCOM has not confirmed; IRGC continues claiming tanker mine strikes in Hormuz at rate of 2–5/week; CENTCOM disputes mine attribution on primary transit lanes; Iran FM Araghchi warned of "new measures" to block Gulf oil exports from other states if US naval blockade continues',
+    tankerRates: 'LATEST (8 Dec, Day 284): IRGC claimed additional tanker mine strikes near Hormuz Dec 7–8 — UKMTO not confirmed as of upd …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
@@ -85,7 +85,7 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 8 (Day 284): UKMTO total vessels attacked 114 (unchanged as of update; IRGC claimed additional mine strikes Dec 7–8 — UKMTO not confirmed); CENTCOM confirmed F-16 friendly fire Dec 6 (incorrect targeting by another US aircraft on Dec 4); IRGC claimed seizure of 2 US recon drones near Qeshm Island Dec 7 (Tehran Times; CENTCOM unconfirmed) …',
+      detail: 'Dec 8 (Day 284): UKMTO total vessels attacked 114 (unchanged as of update; IRGC claimed additional mine strikes Dec 7–8 — UKMTO not confirmed); CENTCOM confirmed F-16 friendly fire Dec 6 (incorrect targeting by another US aircraft on Dec 4) …',
     },
     {
       country: 'Asia',
