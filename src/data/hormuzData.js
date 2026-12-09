@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (9 Dec, Day 285): Qatar formally raised LNG tanker attack at UN Security Council — UN strongly condemned (Gulf News Dec 9); Gulf News reported two additional tanker incidents in Hormuz Dec 8–9 (UKMTO monitoring; confirmed total 114 unchanged); US unveiled new sanctions targeting IRGC-linked shipping networks; Brent ~$93–96/bbl',
-    trumpUltimatum: 'LATEST (9 Dec): Iran\'s atomic energy chief Eslami confirmed Supreme Leader Khamenei has NOT authorized nuclear talks with the US — "Iran has no plans for nuclear talks at this stage" (Arab News; Xinhua Dec 8–9); IAEA inspectors still absent from Iran; Iran\'s 7 Hormuz conditions remain non-negotiable',
-    iranThreat: 'LATEST (9 Dec): Houthis struck a Saudi gas station Dec 9, extending land-strike campaign against Gulf infrastructure (Gulf News); IRGC diplomatic pause Day 129 — 95th consecutive day without confirmed land-based exchanges; Bab al-Mandab blockade Day 143 continues',
+    tankerRates: 'LATEST (9 Dec, Day 285): Qatar formally raised LNG tanker attack at UN Security Council — UN strongly condemned (Gulf Ne …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 9 (Day 285, Bab al-Mandab blockade Day 143): Saudi crude via Red Sea halted 136th consecutive day since July 26; Houthis struck a Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 129 — 95th consecutive day without land-based exchanges; Saudi crude continues Cape of Good Hope routing; Brent ~$93–96/bbl …',
+      detail: 'Dec 9 (Day 285, Bab al-Mandab blockade Day 143): Saudi crude via Red Sea halted 136th consecutive day since July 26; Houthis struck a Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 129 — 95th consecutive day without land-based exchanges …',
     },
     {
       country: 'Iraq',
