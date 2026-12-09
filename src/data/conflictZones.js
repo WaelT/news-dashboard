@@ -2788,6 +2788,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 282', 'irgc five tankers dec 5', 'ukmto 114 vessels', 'ukmto 3 vessels dec 5', 'saronic corsair seized irgc', 'diplomatic pause day 126', '92nd consecutive day', 'houthi blockade day 140', 'lebanon ceasefire day 170', 'brent 93-97'],
   },
+  {
+    id: 318,
+    name: 'Day 285 — Khamenei Blocks Nuclear Talks; Qatar Takes LNG Attack to UN; US New Iran Sanctions',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 285 (Dec 9): Iran\'s atomic energy chief Mohammad Eslami confirmed on Dec 8–9 that Supreme Leader Mojtaba Khamenei has NOT authorized nuclear talks with the United States — "Iran has no plans for nuclear talks at this stage" (Arab News; Breitbart; Xinhua Dec 8). IAEA inspectors remain absent from Iran. Gulf News separately reported two more tankers experienced incidents in the Strait of Hormuz on Dec 8–9 — UKMTO monitoring ongoing. Qatar formally raised the Nov 1 Al Mayeda LNG tanker strike at the UN Security Council; the UN strongly condemned the attack and stressed the responsibility of all parties to ensure free passage (Gulf News; Qatar Living). The US unveiled a new round of sanctions targeting Iranian shipping networks and IRGC-linked entities (Gulf News Dec 9). Houthis reportedly attacked a Saudi gas station on Dec 9, their latest land strike on Gulf infrastructure (Gulf News). IRGC/CENTCOM diplomatic pause Day 129 — 95th consecutive day without confirmed land-based kinetic exchanges. Iran\'s 7 Hormuz conditions remain non-negotiable. Qatari and Omani mediators remain engaged. Houthi Bab al-Mandab blockade Day 143 — Saudi crude via Red Sea halted 136th consecutive day since July 26. Lebanon ceasefire Day 173 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). UKMTO total vessels attacked: 114 (unchanged, confirmed). Brent ~$93–96/bbl. Wikipedia scrape failed (network). (Arab News; Xinhua; Gulf News; Qatar Living; Breitbart; Iran International; Dec 8–9 2026)',
+    status: 'active',
+    keywords: ['day 285', 'khamenei no nuclear talks', 'eslami nuclear talks blocked', 'qatar un lng attack', 'un condemns tanker attack', 'us new iran sanctions', 'houthis saudi gas station', 'diplomatic pause day 129', '95th consecutive day', 'houthi blockade day 143', 'lebanon ceasefire day 173'],
+  },
 ];
 
 export default conflictZones;

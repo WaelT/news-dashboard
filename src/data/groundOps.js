@@ -4192,6 +4192,14 @@ const groundOps = {
       type: 'ceasefire',
       detail: "Day 284 (Dec 8) — Iran's IRGC Navy claimed it seized two US MQ-class recon drones near Qeshm Island on Dec 7 (Tehran Times; CENTCOM has not confirmed as of this run). IRGC continued claiming tanker mine strikes in Hormuz Dec 7–8 — UKMTO has not corroborated these incidents. Brent crude rose ~2% on Dec 7 to ~$91–93/bbl on supply fears. US Congressional Democrats escalated push for legislative cap on Iran war operations (Stripes Dec 7). IRGC/CENTCOM diplomatic pause Day 128 — 94th consecutive day without confirmed land-based kinetic exchanges. Iran's 7 Hormuz conditions non-negotiable. Houthi Bab al-Mandab blockade Day 142 — Saudi crude halted 135th consecutive day. Lebanon ceasefire Day 172 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). UKMTO vessels attacked: 114 (unchanged). Brent ~$91–93/bbl. Wikipedia scrape failed (network). (CENTCOM; Tehran Times; Stripes; CBS News; Al Jazeera; Dec 7–8 2026)",
     },
+    {
+      date: '2026-12-09',
+      lat: 26.5,
+      lng: 56.3,
+      event: "Day 285 — Khamenei Blocks Nuclear Talks; Qatar Raises LNG Attack at UN; US New Sanctions; Houthis Hit Saudi Gas Station",
+      type: 'escalation',
+      detail: "Day 285 (Dec 9) — Iran's atomic energy chief Eslami confirmed Supreme Leader Khamenei has NOT authorized nuclear talks with the US; IAEA inspectors still absent from Iran (Xinhua; Arab News Dec 8–9). Qatar formally raised the LNG tanker attack at the UN Security Council — UN strongly condemned (Gulf News; Qatar Living Dec 9). US unveiled new sanctions targeting IRGC-linked shipping networks (Gulf News Dec 9). Houthis struck a Saudi gas station Dec 9, extending their land-strike campaign. Gulf News reported two additional tanker incidents in Hormuz Dec 8–9 — UKMTO monitoring; total confirmed remains 114. IRGC/CENTCOM diplomatic pause Day 129 — 95th consecutive day without confirmed land-based kinetic exchanges. Iran's 7 Hormuz conditions non-negotiable; Qatari/Omani mediation continues. Houthi Bab al-Mandab blockade Day 143 — Saudi crude halted 136th consecutive day. Lebanon ceasefire Day 173 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. Wikipedia scrape failed (network). (Arab News; Xinhua; Gulf News; Qatar Living; Breitbart; Iran International; Dec 8–9 2026)",
+    },
   ],
 };
 
