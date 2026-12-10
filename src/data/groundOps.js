@@ -4208,6 +4208,14 @@ const groundOps = {
       type: 'escalation',
       detail: "Day 286 (Dec 10) — UKMTO confirmed two vessels struck Dec 7–8 near the Strait of Hormuz: (1) LNG tanker (Nakilat/Qatar Gas Transport Co) set ablaze by unidentified projectile ~9 NM NE of Khasab, Oman — crew safe, no casualties (The Defense Post; Safety4Sea Dec 8); (2) second tanker struck by unknown projectile (The Hans India; UKMTO). UKMTO total confirmed vessels attacked rises to 116. IRGC/CENTCOM diplomatic pause Day 130 — 96th consecutive day without confirmed land-based kinetic exchanges. Iran's 7 Hormuz conditions non-negotiable. IAEA inspectors absent from Iran; nuclear monitoring gaps persist. US Iran sanctions (unveiled Dec 9) targeting IRGC shipping continue tightening pressure. Houthi Bab al-Mandab blockade Day 144 — Saudi crude halted 137th consecutive day. Lebanon ceasefire Day 174 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC 'Severe' maintained. Wikipedia scrape failed (network). (UKMTO; The Defense Post; Safety4Sea; The Hans India; Gulf News; Dec 7–10 2026)",
     },
+    {
+      date: '2026-12-10',
+      lat: 35.7,
+      lng: 51.4,
+      event: "Day 286 — Iran Nationwide Government Shutdown; Fuel Crisis; CIA Oil Revenue Deadline",
+      type: 'escalation',
+      detail: "Day 286 (Dec 10) — Iran declared a nationwide government shutdown Dec 9–10, officially citing flu containment and fuel conservation. Energy supply critically strained by 9 months of US strikes on gas/energy infrastructure + sustained US naval blockade. CIA assessed Iran oil export revenue running out by end-2026. Gasoline deficit ~14M liters/day. US unveiled new Iran sanctions Dec 9 targeting IRGC shipping networks. Khamenei has NOT authorized nuclear talks (Eslami Dec 8-9). IAEA inspectors absent from Iran. IRGC/CENTCOM diplomatic pause Day 130 — 96th consecutive day without confirmed land-based kinetic exchanges. Houthi Bab al-Mandab blockade Day 144 — Saudi crude halted 137th consecutive day. Lebanon ceasefire Day 174 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC 'Severe' maintained. (CBS News; ABC News Australia; CTV News; Al Jazeera; CNBC; Gulf News; Dec 9–10 2026)",
+    },
   ],
 };
 

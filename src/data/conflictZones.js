@@ -2810,6 +2810,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 286', 'ukmto 116 vessels', 'lng tanker nakilat dec 7-8', 'khasab tanker attack', 'diplomatic pause day 130', '96th consecutive day', 'houthi blockade day 144', 'lebanon ceasefire day 174', 'brent 93-96'],
   },
+  {
+    id: 320,
+    name: 'Day 286 — Iran Nationwide Government Shutdown; Fuel Crisis; CIA Oil Revenue Deadline',
+    lat: 35.7,
+    lng: 51.4,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 286 (Dec 10): Iran declared a nationwide government shutdown on December 9–10, 2026, citing flu containment and fuel conservation as the dual rationale. Officials closed all government offices and public venues, while banks, emergency services, military units and police continued to operate (ABC News Australia; CTV News; Al Jazeera Dec 9–10). The energy backdrop is severe: nine months of US strikes on Iranian gas and energy infrastructure, plus the sustained US naval blockade of Iranian ports, have created a gasoline deficit estimated at approximately 14 million liters per day (CTV News). A CIA official publicly assessed that Iran\'s oil export revenue will run out by the end of 2026, underscoring the economic pressure campaign (CBS News). The US unveiled a new round of sanctions targeting Iranian shipping networks and IRGC-linked entities on December 9 (Gulf News). Supreme Leader Khamenei has not authorized nuclear talks (atomic energy chief Eslami confirmed Dec 8–9). IAEA inspectors remain absent from Iran. IRGC/CENTCOM diplomatic pause Day 130 — 96th consecutive day without confirmed land-based kinetic exchanges. Iran\'s 7 Hormuz reopening conditions remain non-negotiable. Houthi Bab al-Mandab blockade Day 144 — Saudi crude via Red Sea halted 137th consecutive day since July 26. Lebanon ceasefire Day 174 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. (CBS News; ABC News Australia; CTV News; Al Jazeera; CNBC; Gulf News; Dec 9–10 2026)',
+    status: 'active',
+    keywords: ['day 286', 'iran government shutdown', 'iran fuel crisis', 'iran energy shortage', 'cia oil revenue deadline', 'iran gasoline deficit', 'us new iran sanctions', 'diplomatic pause day 130', '96th consecutive day', 'houthi blockade day 144', 'lebanon ceasefire day 174'],
+  },
 ];
 
 export default conflictZones;
