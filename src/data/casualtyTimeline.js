@@ -430,6 +430,8 @@ const casualtyTimeline = [
   { date: '2026-12-08', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
   // Day 285: Khamenei confirmed NOT to have authorized nuclear talks (Eslami Dec 8–9); Qatar took LNG tanker attack to UN Security Council — UN strongly condemned; US unveiled new Iran sanctions targeting IRGC shipping; Houthis struck Saudi gas station Dec 9; two additional tanker incidents reported in Hormuz Dec 8–9 (UKMTO monitoring; confirmed total 114); IRGC/CENTCOM diplomatic pause Day 129 — 95th consecutive day without confirmed land-based exchanges; no new confirmed battle deaths from any front; Lebanon ceasefire Day 173 holds (4,386/12,407); Houthi Bab al-Mandab blockade Day 143 — Saudi crude halted 136th consecutive day; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (Arab News; Xinhua; Gulf News; Qatar Living; Breitbart; Dec 9 2026)
   { date: '2026-12-09', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
+  // Day 286: UKMTO confirmed 2 vessels struck Dec 7–8 (LNG tanker + second tanker; vessels attacked 114→116); diplomatic pause Day 130 — 96th consecutive day without land-based exchanges; no new confirmed battle deaths from any front; Lebanon ceasefire Day 174 holds; Houthi Bab al-Mandab blockade Day 144; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (UKMTO; The Defense Post; Safety4Sea; Dec 10 2026)
+  { date: '2026-12-10', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
 ];
 
 export default casualtyTimeline;
