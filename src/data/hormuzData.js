@@ -65,9 +65,9 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (10 Dec, Day 286): UKMTO confirmed 2 vessels struck Dec 7–8 — Nakilat/Qatar Gas Transport Co LNG tanker ablaze ~9 NM NE of Khasab + second tanker struck; vessels attacked 114→116; Qatar raised at UNSC Dec 9; UN condemned …',
-    trumpUltimatum: 'LATEST (10 Dec): diplomatic pause Day 130 — 96th consecutive day without confirmed IRGC land-based launches; IRGC 7 Hormuz conditions non-negotiable; US Iran sanctions package (Dec 9) targeting IRGC shipping networks tightening economic pressure',
-    iranThreat: '10 Dec: IRGC/CENTCOM diplomatic stalemate continues; Iran\'s atomic energy chief Eslami confirmed Supreme Leader Khamenei has NOT authorized nuclear talks; IAEA inspectors remain absent; IRGC nightly maritime operations in Strait ongoing',
+    tankerRates: 'LATEST (10 Dec, Day 286): UKMTO confirmed 2 vessels struck Dec 7–8 — Nakilat/Qatar Gas Transport Co LNG tanker ablaze ~9 …',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
