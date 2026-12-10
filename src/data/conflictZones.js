@@ -2799,6 +2799,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 285', 'khamenei no nuclear talks', 'eslami nuclear talks blocked', 'qatar un lng attack', 'un condemns tanker attack', 'us new iran sanctions', 'houthis saudi gas station', 'diplomatic pause day 129', '95th consecutive day', 'houthi blockade day 143', 'lebanon ceasefire day 173'],
   },
+  {
+    id: 319,
+    name: 'Day 286 — UKMTO Confirms Dec 7–8 Tanker Strikes; Vessels Attacked Rises to 116',
+    lat: 26.2,
+    lng: 56.5,
+    type: 'escalation',
+    icon: 'attack',
+    description: 'Day 286 (Dec 10): UKMTO confirmed two vessels struck Dec 7–8 in and around the Strait of Hormuz: (1) an LNG tanker (Nakilat/Qatar Gas Transport Co) set ablaze by an unidentified projectile approximately 9 nautical miles northeast of Khasab, Oman — crew safe, no casualties (The Defense Post; Safety4Sea Dec 8); (2) a second tanker struck by an unknown projectile near the same area (The Hans India; UKMTO). Total UKMTO-confirmed vessels attacked in this conflict rises to 116. IRGC/CENTCOM diplomatic pause Day 130 — 96th consecutive day without confirmed IRGC land-based ballistic missile or drone launches. Iran\'s 7 Hormuz reopening conditions remain non-negotiable. IAEA inspectors remain absent from Iran; nuclear monitoring gaps continue. US Iran sanctions package (unveiled Dec 9) targeting IRGC shipping networks continues tightening economic pressure. Houthi Bab al-Mandab blockade Day 144 — Saudi crude via Red Sea halted 137th consecutive day since July 26. Lebanon ceasefire Day 174 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. (UKMTO; The Defense Post; Safety4Sea; The Hans India; Gulf News; Dec 7–10 2026)',
+    status: 'active',
+    keywords: ['day 286', 'ukmto 116 vessels', 'lng tanker nakilat dec 7-8', 'khasab tanker attack', 'diplomatic pause day 130', '96th consecutive day', 'houthi blockade day 144', 'lebanon ceasefire day 174', 'brent 93-96'],
+  },
 ];
 
 export default conflictZones;
