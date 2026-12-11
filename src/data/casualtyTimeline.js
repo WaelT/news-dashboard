@@ -432,6 +432,8 @@ const casualtyTimeline = [
   { date: '2026-12-09', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
   // Day 286: UKMTO confirmed 2 vessels struck Dec 7–8 (LNG tanker + second tanker; vessels attacked 114→116); diplomatic pause Day 130 — 96th consecutive day without land-based exchanges; no new confirmed battle deaths from any front; Lebanon ceasefire Day 174 holds; Houthi Bab al-Mandab blockade Day 144; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (UKMTO; The Defense Post; Safety4Sea; Dec 10 2026)
   { date: '2026-12-10', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
+  // Day 287: IRGC/CENTCOM diplomatic pause Day 131 — 97th consecutive day without confirmed land-based exchanges; Iran fuel/energy crisis deepens following nationwide government shutdown Dec 9–10; CIA oil-revenue deadline end-2026 approaching; no new confirmed battle deaths from any front; Lebanon ceasefire Day 175 holds (4,386/12,407); Houthi Bab al-Mandab blockade Day 145 — Saudi crude halted 138th consecutive day; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (CENTCOM; CBS News; Al Jazeera; Dec 11 2026)
+  { date: '2026-12-11', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
 ];
 
 export default casualtyTimeline;
