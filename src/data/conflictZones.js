@@ -2821,6 +2821,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 286', 'iran government shutdown', 'iran fuel crisis', 'iran energy shortage', 'cia oil revenue deadline', 'iran gasoline deficit', 'us new iran sanctions', 'diplomatic pause day 130', '96th consecutive day', 'houthi blockade day 144', 'lebanon ceasefire day 174'],
   },
+  {
+    id: 321,
+    name: 'Day 287 — Diplomatic Pause Day 131; Iran Energy Crisis Deepens; Mediation Stalled; Houthi Blockade Day 145',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'naval',
+    description: 'Day 287 (Dec 11): IRGC/CENTCOM diplomatic pause Day 131 — 97th consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. Iran\'s fuel and energy crisis deepens in the aftermath of the nationwide government shutdown declared Dec 9–10, 2026; gasoline deficit remains approximately 14 million liters per day as the US naval blockade and nine months of infrastructure strikes continue to bite. CIA assessment that Iran\'s oil export revenues will be exhausted by end-2026 continues to pressure Tehran. Supreme Leader Khamenei has not authorized nuclear talks — confirmed by atomic energy chief Eslami Dec 8–9; IAEA inspectors remain absent from Iran. US Iran sanctions package (unveiled Dec 9) targeting IRGC-linked shipping networks continues to tighten financial pressure. Qatari and Omani mediators remain engaged; no breakthrough on Iran\'s 7 Hormuz reopening conditions. UKMTO total confirmed vessels attacked: 116 (unchanged from Dec 10; +2 Dec 7–8: LNG tanker Nakilat/QGTC ablaze ~9 NM NE of Khasab + second tanker struck — Qatar raised at UNSC Dec 9, UN strongly condemned). Houthi Bab al-Mandab blockade Day 145 — Saudi crude via Red Sea halted 138th consecutive day since July 26. Lebanon ceasefire Day 175 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. All figures trajectory-based; Wikipedia scrape failed (network). (CENTCOM; CBS News; Al Jazeera; UKMTO; Dec 11 2026)',
+    status: 'active',
+    keywords: ['day 287', 'diplomatic pause day 131', '97th consecutive day', 'iran fuel crisis deepens', 'iran energy crisis', 'ukmto 116 vessels', 'houthi blockade day 145', 'lebanon ceasefire day 175', 'brent 93-96', 'mediation stalled'],
+  },
 ];
 
 export default conflictZones;
