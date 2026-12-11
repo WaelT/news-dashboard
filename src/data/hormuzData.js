@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-10',
+  updated: '2026-12-11',
 
   current: {
     transitsPerDay: 3,
@@ -65,7 +65,7 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (10 Dec, Day 286): UKMTO confirmed 2 vessels struck Dec 7–8 — Nakilat/Qatar Gas Transport Co LNG tanker ablaze ~9 …',
+    tankerRates: 'LATEST (11 Dec, Day 287): Diplomatic pause Day 131 — 97th consecutive day without land-based kinetic exchanges; UKMTO confirmed vessels attacked: 116 (unchanged from Dec 10); Iran fuel/energy crisis deepens post-shutdown (gasoline deficit ~14M liters/day); Qatari/Omani mediation ongoing — no breakthrough on Iran 7 conditions; Brent ~$93–96/bbl; JMIC "Severe" maintained …',
     trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
     iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
@@ -73,7 +73,7 @@ export const hormuzData = {
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 10 (Day 286, Bab al-Mandab blockade Day 144): Saudi crude via Red Sea halted 137th consecutive day since July 26; Houthis struck a Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 130 — 96th consecutive day without land-based exchanges …',
+      detail: 'Dec 11 (Day 287, Bab al-Mandab blockade Day 145): Saudi crude via Red Sea halted 138th consecutive day since July 26; Houthis struck Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 131 — 97th consecutive day without land-based exchanges; Qatari/Omani mediation ongoing, no breakthrough on Iran 7 conditions; UKMTO confirmed vessels attacked: 116 …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 10 (Day 286): UKMTO total vessels attacked 116 (confirmed; +2 Dec 7–8: LNG tanker Nakilat/QGTC ablaze ~9 NM NE of Khasab + second tanker struck; Qatar raised attack at UNSC Dec 9 — UN strongly condemned; US Iran sanctions targeting IRGC shipping networks (Dec 9) …',
+      detail: 'Dec 11 (Day 287): UKMTO total vessels attacked 116 (confirmed; unchanged from Dec 10; +2 Dec 7–8: LNG tanker Nakilat/QGTC ablaze ~9 NM NE of Khasab + second tanker struck; Qatar raised attack at UNSC Dec 9 — UN strongly condemned; US Iran sanctions targeting IRGC shipping networks Dec 9; Qatari and Omani mediation ongoing — no breakthrough) …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 10 (Day 286): Brent ~$93–96/bbl; diplomatic pause Day 130 — 96th consecutive day; Khamenei NOT authorized nuclear talks (Eslami); IAEA inspectors absent from Iran; Japan and South Korea continue Cape of Good Hope rerouting; Houthi blockade Day 144 …',
+      detail: 'Dec 11 (Day 287): Brent ~$93–96/bbl; diplomatic pause Day 131 — 97th consecutive day; Khamenei NOT authorized nuclear talks (Eslami Dec 8-9); IAEA inspectors absent from Iran; Iran energy crisis deepening — gasoline deficit ~14M liters/day post-shutdown; Japan and South Korea continue Cape of Good Hope rerouting; Houthi blockade Day 145 …',
     },
   ],
 };
