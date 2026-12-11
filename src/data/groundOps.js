@@ -4216,6 +4216,14 @@ const groundOps = {
       type: 'escalation',
       detail: "Day 286 (Dec 10) — Iran declared a nationwide government shutdown Dec 9–10, officially citing flu containment and fuel conservation. Energy supply critically strained by 9 months of US strikes on gas/energy infrastructure + sustained US naval blockade. CIA assessed Iran oil export revenue running out by end-2026. Gasoline deficit ~14M liters/day. US unveiled new Iran sanctions Dec 9 targeting IRGC shipping networks. Khamenei has NOT authorized nuclear talks (Eslami Dec 8-9). IAEA inspectors absent from Iran. IRGC/CENTCOM diplomatic pause Day 130 — 96th consecutive day without confirmed land-based kinetic exchanges. Houthi Bab al-Mandab blockade Day 144 — Saudi crude halted 137th consecutive day. Lebanon ceasefire Day 174 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC 'Severe' maintained. (CBS News; ABC News Australia; CTV News; Al Jazeera; CNBC; Gulf News; Dec 9–10 2026)",
     },
+    {
+      date: '2026-12-11',
+      lat: 26.5,
+      lng: 56.3,
+      event: "Day 287 — Diplomatic Pause Day 131; Hormuz Stalemate; Iran Fuel Crisis Deepens",
+      type: 'ceasefire',
+      detail: "Day 287 (Dec 11) — IRGC/CENTCOM diplomatic pause Day 131 — 97th consecutive day without confirmed land-based kinetic exchanges. Iran's energy and fuel crisis deepens following the nationwide shutdown Dec 9–10; gasoline deficit ~14M liters/day persists as US blockade and strikes on energy infrastructure continue. CIA assessment: Iran oil revenues exhausted by end-2026 drawing near. Qatari and Omani mediation ongoing — no breakthrough on Iran's 7 Hormuz conditions. UKMTO total confirmed vessels attacked: 116 (unchanged). Houthi Bab al-Mandab blockade Day 145 — Saudi crude via Red Sea halted 138th consecutive day since July 26. Lebanon ceasefire Day 175 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC 'Severe' maintained. All figures trajectory-based; Wikipedia scrape failed (network). (CENTCOM; CBS News; Al Jazeera; Dec 11 2026)",
+    },
   ],
 };
 
