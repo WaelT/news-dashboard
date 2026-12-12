@@ -2832,6 +2832,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 287', 'diplomatic pause day 131', '97th consecutive day', 'iran fuel crisis deepens', 'iran energy crisis', 'ukmto 116 vessels', 'houthi blockade day 145', 'lebanon ceasefire day 175', 'brent 93-96', 'mediation stalled'],
   },
+  {
+    id: 322,
+    name: 'Day 288 — Diplomatic Pause Day 132; Iran Fuel Crisis; Houthi Blockade Day 146',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'naval',
+    description: 'Day 288 (Dec 12): IRGC/CENTCOM diplomatic pause Day 132 — 98th consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. Iran\'s fuel and energy crisis persists; CIA oil-revenue exhaustion deadline (end-2026) now imminent. Qatari and Omani mediators remain engaged; Iran\'s 7 Hormuz reopening conditions remain non-negotiable. IAEA inspectors absent from Iran. UKMTO total confirmed vessels attacked: 116 (unchanged). Houthi Bab al-Mandab blockade Day 146 — Saudi crude via Red Sea halted 139th consecutive day since July 26. Lebanon ceasefire Day 176 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. All figures trajectory-based; Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 12 2026)',
+    status: 'active',
+    keywords: ['day 288', 'diplomatic pause day 132', '98th consecutive day', 'iran fuel crisis', 'ukmto 116 vessels', 'houthi blockade day 146', 'lebanon ceasefire day 176', 'brent 93-96'],
+  },
 ];
 
 export default conflictZones;
