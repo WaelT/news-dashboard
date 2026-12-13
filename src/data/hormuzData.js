@@ -66,8 +66,8 @@ export const hormuzData = {
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
     tankerRates: 'LATEST (13 Dec, Day 289): Diplomatic pause Day 133 — 99th consecutive day without land-based kinetic exchanges …',
-    trumpUltimatum: 'LATEST (13 Dec): UKMTO monitoring ongoing — total vessels attacked 116 (confirmed); CIA end-2026 oil-revenue deadline for Iran now days away; Iran\'s 7 Hormuz reopening conditions remain non-negotiable per SNSC',
-    iranThreat: '13 Dec: Iran fuel/energy crisis persists — gasoline deficit ~14M liters/day; Khamenei has NOT authorized nuclear talks (Eslami confirmed Dec 8–9); IAEA inspectors absent from Iran; Iran\'s 7 Hormuz conditions include full US naval withdrawal',
+    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
+    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
   },
 
   disruptions: [
