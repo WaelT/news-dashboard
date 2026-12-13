@@ -437,6 +437,8 @@ export const dailyLaunches = [
   { date: '2026-12-11', missiles: 0, drones: 0, intercepted: 0, targets: [] },
   // Day 288 — IRGC/CENTCOM diplomatic pause Day 132 — 98th consecutive day without confirmed IRGC land-based ballistic missile or drone launches per CENTCOM; Iran fuel/energy crisis deepens; CIA oil-revenue deadline end-2026 imminent; Qatari and Omani mediation ongoing — no breakthrough on Iran's 7 Hormuz conditions; Houthi Bab al-Mandab blockade Day 146 — Saudi crude via Red Sea halted 139th consecutive day; Lebanon ceasefire Day 176 holds (4,386/12,407); Brent ~$93–96/bbl; JMIC "Severe" maintained; no new US KIA (26 total; 865 wounded); countryBreakdown unchanged (CENTCOM; Reuters; Al Jazeera; Dec 12 2026)
   { date: '2026-12-12', missiles: 0, drones: 0, intercepted: 0, targets: [] },
+  // Day 289 — IRGC/CENTCOM diplomatic pause Day 133 — 99th consecutive day without confirmed IRGC land-based ballistic missile or drone launches per CENTCOM; Iran fuel/energy crisis persists with CIA end-2026 oil-revenue deadline now days away; Qatari and Omani mediation ongoing — no breakthrough; IAEA inspectors absent from Iran; UKMTO confirmed vessels attacked: 116 (unchanged); Houthi Bab al-Mandab blockade Day 147 — Saudi crude via Red Sea halted 140th consecutive day since July 26; Lebanon ceasefire Day 177 holds (4,386/12,407); Brent ~$93–96/bbl; JMIC "Severe" maintained; no new US KIA (26 total; 865 wounded); countryBreakdown unchanged (CENTCOM; Reuters; Al Jazeera; Dec 13 2026)
+  { date: '2026-12-13', missiles: 0, drones: 0, intercepted: 0, targets: [] },
 
 ];
 
