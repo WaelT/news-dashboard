@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-12',
+  updated: '2026-12-13',
 
   current: {
     transitsPerDay: 3,
@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (12 Dec, Day 288): Diplomatic pause Day 132 — 98th consecutive day without land-based kinetic exchanges …',
-    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    tankerRates: 'LATEST (13 Dec, Day 289): Diplomatic pause Day 133 — 99th consecutive day without land-based kinetic exchanges …',
+    trumpUltimatum: 'LATEST (13 Dec): UKMTO monitoring ongoing — total vessels attacked 116 (confirmed); CIA end-2026 oil-revenue deadline for Iran now days away; Iran\'s 7 Hormuz reopening conditions remain non-negotiable per SNSC',
+    iranThreat: '13 Dec: Iran fuel/energy crisis persists — gasoline deficit ~14M liters/day; Khamenei has NOT authorized nuclear talks (Eslami confirmed Dec 8–9); IAEA inspectors absent from Iran; Iran\'s 7 Hormuz conditions include full US naval withdrawal',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 12 (Day 288, Bab al-Mandab blockade Day 146): Saudi crude via Red Sea halted 139th consecutive day since July 26; Houthis struck Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 132 — 98th consecutive day without land-based exchanges …',
+      detail: 'Dec 13 (Day 289, Bab al-Mandab blockade Day 147): Saudi crude via Red Sea halted 140th consecutive day since July 26; Houthis struck Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 133 — 99th consecutive day without land-based exchanges …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 12 (Day 288): UKMTO total vessels attacked 116 (confirmed; unchanged; +2 Dec 7–8: LNG tanker Nakilat/QGTC ablaze ~9 NM NE of Khasab + second tanker struck; Qatar raised attack at UNSC Dec 9 — UN strongly condemned; US Iran sanctions targeting IRGC shipping networks Dec 9 …',
+      detail: 'Dec 13 (Day 289): UKMTO total vessels attacked 116 (confirmed; unchanged); diplomatic pause Day 133 — 99th consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran days away; Iran\'s 7 Hormuz conditions remain non-negotiable …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 12 (Day 288): Brent ~$93–96/bbl; diplomatic pause Day 132 — 98th consecutive day; Khamenei NOT authorized nuclear talks (Eslami Dec 8-9); IAEA inspectors absent from Iran; Iran energy crisis deepening — gasoline deficit ~14M liters/day post-shutdown; CIA oil-revenue deadline end-2026 imminent …',
+      detail: 'Dec 13 (Day 289): Brent ~$93–96/bbl; diplomatic pause Day 133 — 99th consecutive day; Khamenei NOT authorized nuclear talks (Eslami Dec 8-9); IAEA inspectors absent from Iran; Iran energy crisis deepening — gasoline deficit ~14M liters/day post-shutdown; CIA oil-revenue deadline end-2026 days away …',
     },
   ],
 };
