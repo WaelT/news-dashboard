@@ -2854,6 +2854,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 289', 'diplomatic pause day 133', '99th consecutive day', 'iran fuel crisis', 'cia oil revenue deadline', 'ukmto 116 vessels', 'houthi blockade day 147', 'lebanon ceasefire day 177', 'brent 93-96'],
   },
+  {
+    id: 324,
+    name: 'Day 290 — IRGC 5-Tanker Mine Claim Rejected by CENTCOM; 100th Day Without Land-Based Launches; CIA Deadline Now',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'naval',
+    description: 'Day 290 (Dec 14): IRGC/CENTCOM diplomatic pause Day 134 — 100th consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces (milestone). The IRGC claimed five commercial tankers struck naval mines and caught fire in the Strait of Hormuz on December 14, 2026; CENTCOM immediately posted a rebuttal on X: "CLAIM: Iran\'s IRGC claims five commercial vessels struck naval mines today while transiting international shipping lanes in the Strait of Hormuz. This is FALSE. NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz." (FXStreet; Al Arabiya; ANI News; Middle East Eye; Israel National News; Tafs.uz; Dec 14 2026). The IRGC also claimed to have shot down a US MQ-9 reconnaissance drone — CENTCOM has not confirmed. No UKMTO confirmed vessel-strike advisories were issued for December 14; total confirmed vessels attacked remains 116. CIA oil-revenue exhaustion deadline for Iran is now essentially at end-2026, the maximum economic-pressure milestone the US has been pursuing. Iran\'s gasoline deficit (~14M liters/day) persists as the US naval blockade and nine months of infrastructure strikes continue to bite. Qatari and Omani mediators remain engaged; Iran\'s 7 Hormuz reopening conditions remain non-negotiable per the SNSC. IAEA inspectors absent from Iran; nuclear monitoring gaps continue. Houthi Bab al-Mandab blockade Day 148 — Saudi crude via Red Sea halted 141st consecutive day since July 26. Lebanon ceasefire Day 178 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. Wikipedia scrape failed (network). (CENTCOM X; FXStreet; Al Arabiya; ANI News; Middle East Eye; Dec 14 2026)',
+    status: 'active',
+    keywords: ['day 290', 'diplomatic pause day 134', '100th consecutive day', 'irgc mine claim false', 'centcom denies', 'five tankers mines', 'cia oil revenue deadline', 'ukmto 116 vessels', 'houthi blockade day 148', 'lebanon ceasefire day 178', 'brent 93-96'],
+  },
 ];
 
 export default conflictZones;

@@ -40,7 +40,7 @@
 //          RFE/RL/CBS News/NPR (June 3 2026 — US House passes War Powers resolution 215-208; bipartisan rebuke of Trump Iran war authority)
 //          Al Jazeera/NPR/Arab News/Washington Post (June 3 2026 — IRGC drones strike Kuwait Intl Airport: 1 killed (Indian citizen), 63 injured; BDF intercepts 3 Iranian BMs; CENTCOM self-defense strikes Qeshm; Brent ~$97-101/bbl)
 export const hormuzData = {
-  updated: '2026-12-13',
+  updated: '2026-12-14',
 
   current: {
     transitsPerDay: 3,
@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (13 Dec, Day 289): Diplomatic pause Day 133 — 99th consecutive day without land-based kinetic exchanges …',
-    trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    tankerRates: 'LATEST (14 Dec, Day 290): Diplomatic pause Day 134 — 100th consecutive day without land-based kinetic exchanges (milestone); IRGC claimed 5 tankers hit mines Dec 14 — CENTCOM called FALSE; no new UKMTO confirmed vessel strikes (total 116); CIA oil-revenue deadline now at end-2026 …',
+    trumpUltimatum: 'LATEST (14 Dec): CENTCOM on X: "CLAIM: Iran\'s IRGC claims five commercial vessels struck naval mines today while transiting international shipping lanes in the Strait of Hormuz. This is FALSE. NO ships have ever hit sea mines while transiting internationally recognized traffic lanes." (FXStreet; Al Arabiya; ANI; Middle East Eye; Dec 14 2026)',
+    iranThreat: '14 Dec: IRGC claimed five tankers struck naval mines and caught fire in the Strait of Hormuz on unauthorized routes with AIS disabled — CENTCOM denied. IRGC also claimed downed a US MQ-9 reconnaissance drone (unconfirmed by CENTCOM)',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 13 (Day 289, Bab al-Mandab blockade Day 147): Saudi crude via Red Sea halted 140th consecutive day since July 26; Houthis struck Saudi gas station Dec 9 (Gulf News); Hormuz diplomatic pause Day 133 — 99th consecutive day without land-based exchanges …',
+      detail: 'Dec 14 (Day 290, Bab al-Mandab blockade Day 148): Saudi crude via Red Sea halted 141st consecutive day since July 26; Hormuz diplomatic pause Day 134 — 100th consecutive day without land-based exchanges (milestone); IRGC 5-tanker mine claim denied by CENTCOM Dec 14 …',
     },
     {
       country: 'Iraq',
@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 13 (Day 289): UKMTO total vessels attacked 116 (confirmed; unchanged); diplomatic pause Day 133 — 99th consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran days away; Iran\'s 7 Hormuz conditions remain non-negotiable …',
+      detail: 'Dec 14 (Day 290): UKMTO total vessels attacked 116 (confirmed; unchanged — IRGC Dec 14 5-tanker claim denied by CENTCOM); diplomatic pause Day 134 — 100th consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran now essentially HERE; Iran\'s 7 Hormuz conditions remain non-negotiable …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 13 (Day 289): Brent ~$93–96/bbl; diplomatic pause Day 133 — 99th consecutive day; Khamenei NOT authorized nuclear talks (Eslami Dec 8-9); IAEA inspectors absent from Iran; Iran energy crisis deepening — gasoline deficit ~14M liters/day post-shutdown; CIA oil-revenue deadline end-2026 days away …',
+      detail: 'Dec 14 (Day 290): Brent ~$93–96/bbl; diplomatic pause Day 134 — 100th consecutive day; Khamenei NOT authorized nuclear talks; IAEA inspectors absent from Iran; Iran energy crisis deepening — gasoline deficit ~14M liters/day post-shutdown; CIA oil-revenue deadline end-2026 now essentially HERE; IRGC 5-tanker mine claim Dec 14 denied by CENTCOM — competing information operations continue …',
     },
   ],
 };
