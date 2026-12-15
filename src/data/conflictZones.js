@@ -2865,6 +2865,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 290', 'diplomatic pause day 134', '100th consecutive day', 'irgc mine claim false', 'centcom denies', 'five tankers mines', 'cia oil revenue deadline', 'ukmto 116 vessels', 'houthi blockade day 148', 'lebanon ceasefire day 178', 'brent 93-96'],
   },
+  {
+    id: 325,
+    name: 'Day 291 — Diplomatic Pause Day 135; CIA End-2026 Revenue Deadline Arrives; 101st Consecutive Day Without Land-Based Launches',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'naval',
+    description: 'Day 291 (Dec 15): IRGC/CENTCOM diplomatic pause Day 135 — 101st consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. The CIA\'s end-2026 oil-revenue exhaustion deadline for Iran has now effectively arrived (Dec 15, 2026 — 16 days before year-end), marking the maximum economic-pressure milestone the US campaign has been driving toward. Iran\'s gasoline deficit remains approximately 14 million liters per day as the US naval blockade and nine months of infrastructure strikes continue to grind down the economy. Supreme Leader Khamenei has not authorized nuclear talks; atomic energy chief Eslami confirmed no inspections are imminent. IAEA inspectors remain absent from Iran. Qatari and Omani mediators remain engaged; Iran\'s 7 Hormuz reopening conditions remain non-negotiable per the SNSC. UKMTO total confirmed vessels attacked: 116 (unchanged from Dec 7–8). Houthi Bab al-Mandab blockade Day 149 — Saudi crude via Red Sea halted 142nd consecutive day since July 26. Lebanon ceasefire Day 179 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; CBS News; Dec 15 2026)',
+    status: 'active',
+    keywords: ['day 291', 'diplomatic pause day 135', '101st consecutive day', 'cia oil revenue deadline arrives', 'iran end-2026 deadline', 'ukmto 116 vessels', 'houthi blockade day 149', 'lebanon ceasefire day 179', 'brent 93-96', 'iran fuel crisis'],
+  },
 ];
 
 export default conflictZones;
