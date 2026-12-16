@@ -2876,6 +2876,17 @@ const conflictZones = [
     status: 'active',
     keywords: ['day 291', 'diplomatic pause day 135', '101st consecutive day', 'cia oil revenue deadline arrives', 'iran end-2026 deadline', 'ukmto 116 vessels', 'houthi blockade day 149', 'lebanon ceasefire day 179', 'brent 93-96', 'iran fuel crisis'],
   },
+  {
+    id: 326,
+    name: 'Day 292 — Diplomatic Pause Day 136; 102nd Consecutive Day Without Land-Based Launches; 15 Days to Year-End',
+    lat: 26.5,
+    lng: 56.3,
+    type: 'escalation',
+    icon: 'naval',
+    description: 'Day 292 (Dec 16): IRGC/CENTCOM diplomatic pause Day 136 — 102nd consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. The CIA\'s end-2026 oil-revenue exhaustion deadline for Iran is now 15 days away (Dec 31). Iran\'s gasoline deficit (~14M liters/day) persists as the US naval blockade continues to restrict oil exports. Khamenei has not authorized nuclear talks; IAEA inspectors remain absent from Iran. Qatari and Omani mediators remain engaged with no breakthrough on Iran\'s 7 Hormuz reopening conditions. UKMTO total confirmed vessels attacked: 116 (unchanged). Houthi Bab al-Mandab blockade Day 150 — Saudi crude via Red Sea halted 143rd consecutive day since July 26. Lebanon ceasefire Day 180 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 16 2026)',
+    status: 'active',
+    keywords: ['day 292', 'diplomatic pause day 136', '102nd consecutive day', 'cia oil revenue deadline 15 days', 'ukmto 116 vessels', 'houthi blockade day 150', 'lebanon ceasefire day 180', 'brent 93-96', 'iran fuel crisis'],
+  },
 ];
 
 export default conflictZones;
