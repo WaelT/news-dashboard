@@ -85,11 +85,11 @@ export const hormuzData = {
     },
     {
       country: 'Oman',
-      detail: 'Dec 16 (Day 292): UKMTO total vessels attacked 116 (confirmed; unchanged); diplomatic pause Day 136 — 102nd consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran now 15 days away (Dec 31); IRGC 7 Hormuz conditions remain non-negotiable …',
+      detail: 'Dec 16 (Day 292): UKMTO total vessels attacked 116 (confirmed; unchanged — no new incidents confirmed in last 24h); diplomatic pause Day 136 — 102nd consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran now 15 days away (Dec 31) …',
     },
     {
       country: 'Asia',
-      detail: 'Dec 16 (Day 292): Brent ~$93–96/bbl; diplomatic pause Day 136 — 102nd consecutive day; Khamenei NOT authorized nuclear talks; IAEA inspectors absent from Iran; Iran energy crisis ongoing — gasoline deficit ~14M liters/day; CIA end-2026 deadline 15 days away …',
+      detail: 'Dec 16 (Day 292): Brent ~$93–96/bbl; diplomatic pause Day 136 — 102nd consecutive day; Khamenei NOT authorized nuclear talks; IAEA inspectors absent from Iran; Iran energy crisis ongoing — gasoline deficit ~14M liters/day; CIA end-2026 oil-revenue deadline 15 days away …',
     },
   ],
 };
