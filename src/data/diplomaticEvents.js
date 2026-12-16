@@ -4309,10 +4309,10 @@ const diplomaticEvents = [
   },
   {
     date: '2026-12-16',
-    event: 'Day 292 — Diplomatic Pause Day 136; 102nd Consecutive Day Without Land-Based Launches; 15 Days to Year-End CIA Deadline',
+    event: 'Day 292 — Diplomatic Pause Day 136; Bab al-Mandab Blockade Day 150; Year-End Revenue Deadline 15 Days Away',
     type: 'escalation',
     status: 'stalled',
-    detail: 'Day 292 (Dec 16) — IRGC/CENTCOM diplomatic pause Day 136 — 102nd consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. The CIA\'s end-2026 oil-revenue exhaustion deadline for Iran is now 15 days away. Iran\'s gasoline deficit (~14M liters/day) persists as the US naval blockade and infrastructure strikes continue. Khamenei has not authorized nuclear talks; IAEA inspectors remain absent from Iran. Qatari and Omani mediators remain engaged; Iran\'s 7 Hormuz reopening conditions remain non-negotiable per the SNSC. UKMTO total confirmed vessels attacked: 116 (unchanged). Houthi Bab al-Mandab blockade Day 150 — Saudi crude via Red Sea halted 143rd consecutive day since July 26. Lebanon ceasefire Day 180 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 16 2026)',
+    detail: 'Day 292 (Dec 16) — IRGC/CENTCOM diplomatic pause Day 136 — 102nd consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. CIA\'s end-2026 oil-revenue exhaustion deadline for Iran is now 15 days away (Dec 31) — the peak economic-pressure milestone the US campaign has been driving toward. Iran\'s gasoline deficit (~14M liters/day) persists as nine months of US naval blockade and infrastructure strikes continue to grind the economy. Supreme Leader Khamenei has not authorized nuclear talks; IAEA inspectors remain absent from Iran. Qatari and Omani mediators remain engaged; Iran\'s 7 Hormuz reopening conditions remain non-negotiable per the SNSC. UKMTO total confirmed vessels attacked: 116 (unchanged — no new incidents confirmed in last 24h). Houthi Bab al-Mandab blockade Day 150 — Saudi crude via Red Sea halted 143rd consecutive day since July 26. Lebanon ceasefire Day 180 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC "Severe" maintained. Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 16 2026)',
   },
 ];
 

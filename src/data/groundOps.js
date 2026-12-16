@@ -4260,9 +4260,9 @@ const groundOps = {
       date: '2026-12-16',
       lat: 26.5,
       lng: 56.3,
-      event: "Day 292 — Diplomatic Pause Day 136; 102nd Consecutive Day Without Land-Based Launches; Year-End Deadline 15 Days Away",
+      event: "Day 292 — Diplomatic Pause Day 136; Bab al-Mandab Blockade Day 150; 102nd Consecutive Day Without Land-Based Launches",
       type: 'ceasefire',
-      detail: "Day 292 (Dec 16) — IRGC/CENTCOM diplomatic pause Day 136 — 102nd consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. The CIA's end-2026 oil-revenue exhaustion deadline for Iran is now 15 days away (Dec 31). Iran's gasoline deficit (~14M liters/day) persists as the US naval blockade continues. Khamenei has not authorized nuclear talks; IAEA inspectors remain absent from Iran. Qatari and Omani mediators remain engaged — no breakthrough on Iran's 7 Hormuz reopening conditions. UKMTO total confirmed vessels attacked: 116 (unchanged). Houthi Bab al-Mandab blockade Day 150 — Saudi crude via Red Sea halted 143rd consecutive day since July 26. Lebanon ceasefire Day 180 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC 'Severe' maintained. Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 16 2026)",
+      detail: "Day 292 (Dec 16) — IRGC/CENTCOM diplomatic pause Day 136 — 102nd consecutive day without confirmed land-based kinetic exchanges between IRGC and US-led forces. CIA's end-2026 oil-revenue exhaustion deadline for Iran is now 15 days away (Dec 31). Iran's gasoline deficit (~14M liters/day) persists as nine months of US naval blockade and infrastructure strikes continue. Khamenei has not authorized nuclear talks; IAEA inspectors remain absent from Iran. Qatari and Omani mediators remain engaged — no breakthrough on Iran's 7 Hormuz reopening conditions. UKMTO total confirmed vessels attacked: 116 (unchanged — no new incidents confirmed in last 24h). Houthi Bab al-Mandab blockade Day 150 — Saudi crude via Red Sea halted 143rd consecutive day since July 26. Lebanon ceasefire Day 180 holds (4,386/12,407). No new US KIA (26 total; 865 wounded). Brent ~$93–96/bbl. JMIC 'Severe' maintained. Wikipedia scrape failed (network). (CENTCOM; Reuters; Al Jazeera; Dec 16 2026)",
     },
   ],
 };
