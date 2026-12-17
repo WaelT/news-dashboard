@@ -65,15 +65,15 @@ export const hormuzData = {
     minesFound: 12,
     minelayersDestroyed: 20,    // +1 Dec 3: CENTCOM destroyed 2nd IRGC mine-laying sea drone this week — aircraft strike on unmanned Iranian vessel launched from Iran's central coast before it could deploy mines in the strait; CENTCOM confirmed Dec 4 (Maritime Executive; CENTCOM; Xinhua Dec 5 2026); prior 19: +1 Nov 29: CENTCOM struck and destroyed Iranian minelaying vessel (drone/boat) in Strait of Hormuz before it could deploy mines (ABC News "CENTCOM claims strike on Iranian minelaying drone"; CNBC Nov 29 2026)
     insuranceSurge: '+700% (war-risk premiums peaked at 60× pre-crisis for new coverage; hull + P&I war risk 8× pre-war …',
-    tankerRates: 'LATEST (17 Dec, Day 293): Diplomatic pause Day 137 — 103rd consecutive day without land-based kinetic exchanges …',
+    tankerRates: 'LATEST (17 Dec, Day 293): IRGC declared "new era in maritime traffic control" Dec 16 — IRGC chief Rezaei ordered forces to break US naval blockade; IRGC claimed 4 tankers struck Dec 16 (2 hitting mines west of strait, 2 exploding during ship-to-ship crude transfers east of strait); 7+ attacks on commercial shipping reported in Hormuz in past 24h (Iran International; Washington Times; Gulf News Dec 16–17) — CENTCOM/UKMTO have not corroborated all IRGC claims as of 17 Dec. Diplomatic pause Day 137 — 103rd consecutive day without confirmed land-based kinetic exchanges …',
     trumpUltimatum: 'LATEST (15 Nov): the United Kingdom Maritime Trade Operations (UKMTO) said it had received a report from Indian shipping authorities of an attack on an eastbound oil tanker transiting the Persian Gulf before entering the Strait of Hormuz',
-    iranThreat: '14 Nov: the Iranian Navy reported that an oil tanker had struck a naval mine in the eastern Strait of Hormuz and caught fire',
+    iranThreat: '16 Dec: IRGC SNSC chief Rezaei declared "a new era in maritime traffic control" and ordered IRGC forces to break the US naval blockade of Hormuz — IRGC claimed 4 tankers struck in Strait of Hormuz on Dec 16, including 2 hitting mines to the west and 2 exploding during ship-to-ship crude transfers to the east; 7+ shipping incidents reported in past 24h (Iran International; Washington Times; Gulf News Dec 16–17); CENTCOM and UKMTO have not corroborated all claims as of 17 Dec 2026',
   },
 
   disruptions: [
     {
       country: 'Saudi Arabia',
-      detail: 'Dec 17 (Day 293, Bab al-Mandab blockade Day 151): Saudi crude via Red Sea halted 144th consecutive day since July 26; Hormuz diplomatic pause Day 137 — 103rd consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran now 14 days away (Dec 31) …',
+      detail: 'Dec 17 (Day 293, Bab al-Mandab blockade Day 151): Dec 16 — Houthi projectile struck Jazan (Saudi Arabia) power generation plant; Saudi air defenses intercepted 2 ballistic missiles; limited power outage, no injuries, power restored — Saudi-led coalition launched retaliatory airstrikes on Sanaa and Ras Isa oil port (The National News; Shafaq; Middle East Eye Dec 16); Saudi crude via Red Sea halted 144th consecutive day since July 26; Hormuz diplomatic pause Day 137 — 103rd consecutive day without land-based exchanges; CIA end-2026 oil-revenue deadline for Iran now 14 days away (Dec 31) …',
     },
     {
       country: 'Iraq',
