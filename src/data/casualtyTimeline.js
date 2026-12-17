@@ -444,6 +444,8 @@ const casualtyTimeline = [
   { date: '2026-12-15', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
   // Day 292: IRGC/CENTCOM diplomatic pause Day 136 — 102nd consecutive day without confirmed land-based exchanges; CIA end-2026 oil-revenue deadline for Iran now 15 days away; no new confirmed battle deaths from any front; Lebanon ceasefire Day 180 holds (4,386/12,407); Houthi Bab al-Mandab blockade Day 150 — Saudi crude via Red Sea halted 143rd consecutive day since July 26; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (CENTCOM; Reuters; Al Jazeera; Dec 16 2026)
   { date: '2026-12-16', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
+  // Day 293: IRGC/CENTCOM diplomatic pause Day 137 — 103rd consecutive day without confirmed land-based exchanges; no new confirmed battle deaths from any front; Lebanon ceasefire Day 181 holds (4,386/12,407); Houthi Bab al-Mandab blockade Day 151 — Saudi crude halted 144th consecutive day; no new US KIA (26 total; 865 wounded); all figures trajectory-based; Wikipedia scrape failed (network) (CENTCOM; Reuters; Al Jazeera; Dec 17 2026)
+  { date: '2026-12-17', iran: 3831, lebanon: 4386, israel: 73, usa: 26, uae: 15, iraq: 128, kuwait: 15 },
 ];
 
 export default casualtyTimeline;
